@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T19:22:28.108Z",
+  "generatedAt": "2026-11-28T21:22:24.888Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -102,8 +102,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-11-28T18:24:05.045Z",
-      "lastSuccessAt": "2026-11-28T18:24:05.045Z",
+      "lastCheckedAt": "2026-11-28T21:22:23.879Z",
+      "lastSuccessAt": "2026-11-28T21:22:23.879Z",
       "lastChangedAt": "2026-09-16T18:33:46.668Z",
       "monitorStatus": "ok",
       "price": 25.17,
@@ -245,10 +245,10 @@
         "shippingSourceId": "canyon-shipping-ie-gear",
         "enabled": true
       },
-      "lastCheckedAt": "2026-11-28T19:22:27.650Z",
-      "lastSuccessAt": "2026-11-28T16:22:23.910Z",
-      "lastChangedAt": "2026-11-24T02:27:18.611Z",
-      "monitorStatus": "price_missing",
+      "lastCheckedAt": "2026-11-28T21:22:24.888Z",
+      "lastSuccessAt": "2026-11-28T21:22:24.888Z",
+      "lastChangedAt": "2026-11-28T21:22:24.888Z",
+      "monitorStatus": "ok",
       "price": 49.99,
       "currency": "EUR",
       "availability": "out_of_stock",
@@ -256,10 +256,16 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "32dc312acf636a269b437db6aa6aa97e8e5eadc09055a2bf8208c24c75cff860",
-      "consecutiveFailures": 1,
-      "errorText": "No trustworthy price could be extracted from this page.",
-      "responseUrl": "https://www.canyon.com/en-ie/gear/bike-parts/drivetrain/cassettes/shimano-ultegra-cs-r8000-11-speed-cassette/9100584.html?dwvar_9100584_pv_kassette=11-30+11S"
+      "contentHash": "92c3310237e9db89b58cf06b001c3aaf0e946fb9ecbb9e0f7d4939235d72533a",
+      "consecutiveFailures": 0,
+      "errorText": null,
+      "responseUrl": "https://www.canyon.com/en-ie/gear/bike-parts/drivetrain/cassettes/shimano-ultegra-cs-r8000-11-speed-cassette/9100584.html?dwvar_9100584_pv_kassette=11-30+11S",
+      "extracted": {
+        "sku": null,
+        "mpn": null,
+        "gtin": null
+      },
+      "rawPrice": 49.99
     },
     "dtsupply-de-knipex-8603250": {
       "sourceId": "dtsupply-de-knipex-8603250",
