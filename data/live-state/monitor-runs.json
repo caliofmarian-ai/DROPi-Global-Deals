@@ -1,7 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T17:22:18.281Z",
+  "generatedAt": "2026-11-28T18:24:05.765Z",
   "runs": [
+    {
+      "status": "completed",
+      "startedAt": "2026-11-28T18:24:05.045Z",
+      "finishedAt": "2026-11-28T18:24:05.765Z",
+      "sourcesDue": 1,
+      "checked": 1,
+      "changed": 0,
+      "failed": 0,
+      "results": [
+        {
+          "sourceId": "halfords-ie-cnhg701-116",
+          "status": "ok",
+          "changed": false,
+          "price": 25.17,
+          "shippingToIreland": null,
+          "error": null
+        }
+      ]
+    },
     {
       "status": "completed",
       "startedAt": "2026-11-28T17:22:18.280Z",
@@ -2192,25 +2211,6 @@
           "changed": false,
           "price": 25.17,
           "shippingToIreland": null,
-          "error": null
-        }
-      ]
-    },
-    {
-      "status": "completed",
-      "startedAt": "2026-11-24T14:23:36.350Z",
-      "finishedAt": "2026-11-24T14:23:39.965Z",
-      "sourcesDue": 1,
-      "checked": 1,
-      "changed": 0,
-      "failed": 0,
-      "results": [
-        {
-          "sourceId": "reichelt-shipping-ie-dhl-10kg",
-          "status": "ok",
-          "changed": false,
-          "price": null,
-          "shippingToIreland": 9.95,
           "error": null
         }
       ]
