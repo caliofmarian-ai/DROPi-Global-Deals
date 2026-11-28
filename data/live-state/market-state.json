@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T18:24:05.045Z",
+  "generatedAt": "2026-11-28T19:22:28.108Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -60,8 +60,8 @@
         "currency": "EUR",
         "enabled": true
       },
-      "lastCheckedAt": "2026-11-28T12:26:48.760Z",
-      "lastSuccessAt": "2026-11-28T12:26:48.760Z",
+      "lastCheckedAt": "2026-11-28T19:22:25.016Z",
+      "lastSuccessAt": "2026-11-28T19:22:25.016Z",
       "lastChangedAt": "2026-09-16T18:33:45.805Z",
       "monitorStatus": "ok",
       "price": null,
@@ -71,7 +71,7 @@
       "shipsToIreland": null,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "d8318cb6fb4795edb4ff883fcc8e60230af9a5b5948f7fc4360b707522911684",
+      "contentHash": "55301b42f1bbbc32e3a8466bd50504276742656395990315dcae4e4602ec4a65",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.canyon.com/en-ie/customer-service/shipping-delivery/shipping.html",
@@ -245,10 +245,10 @@
         "shippingSourceId": "canyon-shipping-ie-gear",
         "enabled": true
       },
-      "lastCheckedAt": "2026-11-28T16:22:23.910Z",
+      "lastCheckedAt": "2026-11-28T19:22:27.650Z",
       "lastSuccessAt": "2026-11-28T16:22:23.910Z",
       "lastChangedAt": "2026-11-24T02:27:18.611Z",
-      "monitorStatus": "ok",
+      "monitorStatus": "price_missing",
       "price": 49.99,
       "currency": "EUR",
       "availability": "out_of_stock",
@@ -256,16 +256,10 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "9b47be9944fafcc7c2f66576616f33ac917b9589613c239f419ede9c0ec48094",
-      "consecutiveFailures": 0,
-      "errorText": null,
-      "responseUrl": "https://www.canyon.com/en-ie/gear/bike-parts/drivetrain/cassettes/shimano-ultegra-cs-r8000-11-speed-cassette/9100584.html?dwvar_9100584_pv_kassette=11-30+11S",
-      "extracted": {
-        "sku": null,
-        "mpn": null,
-        "gtin": null
-      },
-      "rawPrice": 49.99
+      "contentHash": "32dc312acf636a269b437db6aa6aa97e8e5eadc09055a2bf8208c24c75cff860",
+      "consecutiveFailures": 1,
+      "errorText": "No trustworthy price could be extracted from this page.",
+      "responseUrl": "https://www.canyon.com/en-ie/gear/bike-parts/drivetrain/cassettes/shimano-ultegra-cs-r8000-11-speed-cassette/9100584.html?dwvar_9100584_pv_kassette=11-30+11S"
     },
     "dtsupply-de-knipex-8603250": {
       "sourceId": "dtsupply-de-knipex-8603250",
@@ -423,8 +417,8 @@
         "shippingSourceId": "reichelt-shipping-ie-dhl-10kg",
         "enabled": true
       },
-      "lastCheckedAt": "2026-11-28T16:22:24.967Z",
-      "lastSuccessAt": "2026-11-28T16:22:24.967Z",
+      "lastCheckedAt": "2026-11-28T19:22:28.108Z",
+      "lastSuccessAt": "2026-11-28T19:22:28.108Z",
       "lastChangedAt": "2026-11-21T06:29:59.484Z",
       "monitorStatus": "ok",
       "price": 53.85,
@@ -434,7 +428,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "f951dcb7e8dcce70d793294f09802d068b9844c594f37be0da3930aca816dc36",
+      "contentHash": "5ef415f5a744eb438948d822865eade36ecced91e696ac473fa7379097f30d3a",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.reichelt.com/ie/en/shop/product/pliers_wrench_250_mm_sw_up_to_46_mm-29233",
@@ -470,8 +464,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-11-28T16:22:22.224Z",
-      "lastSuccessAt": "2026-11-28T16:22:22.224Z",
+      "lastCheckedAt": "2026-11-28T19:22:26.056Z",
+      "lastSuccessAt": "2026-11-28T19:22:26.056Z",
       "lastChangedAt": "2026-10-07T08:41:16.011Z",
       "monitorStatus": "ok",
       "price": 81.95,
