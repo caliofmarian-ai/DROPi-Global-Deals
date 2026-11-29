@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T05:22:50.762Z",
+  "generatedAt": "2026-11-29T06:31:45.326Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -102,8 +102,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-11-29T03:26:07.321Z",
-      "lastSuccessAt": "2026-11-29T03:26:07.321Z",
+      "lastCheckedAt": "2026-11-29T06:31:41.837Z",
+      "lastSuccessAt": "2026-11-29T06:31:41.837Z",
       "lastChangedAt": "2026-09-16T18:33:46.668Z",
       "monitorStatus": "ok",
       "price": 25.17,
@@ -113,7 +113,7 @@
       "shipsToIreland": null,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "815328752896115611b0e0227a0d649b71b32829137cac267b230ee75e85e4f7",
+      "contentHash": "852bc08f0d222b57cfc58192f651ab6d90efbe1287a1ad41a811e36b68ca4f34",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.halfords.ie/cycling/gears-drivetrain-cables/shimano-xt%2Fultegra-cn-hg701-11-speed-chain%2C-116-links-730667.html",
@@ -423,8 +423,8 @@
         "shippingSourceId": "reichelt-shipping-ie-dhl-10kg",
         "enabled": true
       },
-      "lastCheckedAt": "2026-11-29T02:27:21.912Z",
-      "lastSuccessAt": "2026-11-29T02:27:21.912Z",
+      "lastCheckedAt": "2026-11-29T06:31:45.326Z",
+      "lastSuccessAt": "2026-11-29T06:31:45.326Z",
       "lastChangedAt": "2026-11-21T06:29:59.484Z",
       "monitorStatus": "ok",
       "price": 53.85,
@@ -434,7 +434,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "a05260220428794374f28dddd4745d89f024fac6ae1a56a66249494c791118a4",
+      "contentHash": "c7c01ea72285cf433cad0f00825ffecd08bdf73b89f775cbe7cd24dcff445396",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.reichelt.com/ie/en/shop/product/pliers_wrench_250_mm_sw_up_to_46_mm-29233",
@@ -470,8 +470,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-11-29T02:27:19.987Z",
-      "lastSuccessAt": "2026-11-29T02:27:19.987Z",
+      "lastCheckedAt": "2026-11-29T06:31:43.085Z",
+      "lastSuccessAt": "2026-11-29T06:31:43.085Z",
       "lastChangedAt": "2026-10-07T08:41:16.011Z",
       "monitorStatus": "ok",
       "price": 81.95,
