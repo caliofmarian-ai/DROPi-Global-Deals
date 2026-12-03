@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T21:22:24.888Z",
+  "generatedAt": "2026-12-03T01:38:26.850Z",
   "products": {
     "__shipping__": [
       {
@@ -189,6 +189,18 @@
       }
     ],
     "shimano-csr8000-11-30": [
+      {
+        "sourceId": "canyon-ie-csr8000-11-30",
+        "offerKind": "source_offer",
+        "checkedAt": "2026-12-03T01:38:26.850Z",
+        "eventType": "changed",
+        "monitorStatus": "ok",
+        "price": 65.99,
+        "currency": "EUR",
+        "availability": "out_of_stock",
+        "shippingToIreland": null,
+        "contentHash": "40d7b54b301d0469de7ac4a504f5fcda227db803a94c9841381a211d281e3c96"
+      },
       {
         "sourceId": "canyon-ie-csr8000-11-30",
         "offerKind": "source_offer",
