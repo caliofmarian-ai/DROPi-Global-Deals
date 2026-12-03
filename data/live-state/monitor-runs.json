@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T16:31:59.783Z",
+  "generatedAt": "2026-12-03T17:28:09.992Z",
   "runs": [
+    {
+      "status": "completed",
+      "startedAt": "2026-12-03T17:28:09.992Z",
+      "finishedAt": "2026-12-03T17:28:09.992Z",
+      "sourcesDue": 0,
+      "checked": 0,
+      "changed": 0,
+      "failed": 0,
+      "results": []
+    },
     {
       "status": "completed",
       "startedAt": "2026-12-03T16:31:55.225Z",
@@ -2218,33 +2228,6 @@
       "changed": 0,
       "failed": 0,
       "results": []
-    },
-    {
-      "status": "completed",
-      "startedAt": "2026-11-29T13:22:28.598Z",
-      "finishedAt": "2026-11-29T13:22:32.856Z",
-      "sourcesDue": 2,
-      "checked": 2,
-      "changed": 0,
-      "failed": 0,
-      "results": [
-        {
-          "sourceId": "toolfix-ie-knipex-8603250",
-          "status": "ok",
-          "changed": false,
-          "price": 81.95,
-          "shippingToIreland": null,
-          "error": null
-        },
-        {
-          "sourceId": "reichelt-ie-knipex-8603250",
-          "status": "ok",
-          "changed": false,
-          "price": 53.85,
-          "shippingToIreland": null,
-          "error": null
-        }
-      ]
     }
   ]
 }
