@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T10:23:00.444Z",
+  "generatedAt": "2026-12-04T11:22:54.456Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -245,8 +245,8 @@
         "shippingSourceId": "canyon-shipping-ie-gear",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-04T07:24:55.118Z",
-      "lastSuccessAt": "2026-12-04T07:24:55.118Z",
+      "lastCheckedAt": "2026-12-04T11:22:53.031Z",
+      "lastSuccessAt": "2026-12-04T11:22:53.031Z",
       "lastChangedAt": "2026-12-03T01:38:26.850Z",
       "monitorStatus": "ok",
       "price": 65.99,
@@ -256,7 +256,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "59864aa7793c2601640557af1bcdead92d5feda4cdbaa9659e4bc1d81b1a2034",
+      "contentHash": "9533465f090fd9a26ccae510c0ecf80c8c01655e6e79d88570506b8fbee13130",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.canyon.com/en-ie/gear/bike-parts/drivetrain/cassettes/shimano-ultegra-cs-r8000-11-speed-cassette/9100584.html?dwvar_9100584_pv_kassette=11-30+11S",
@@ -423,8 +423,8 @@
         "shippingSourceId": "reichelt-shipping-ie-dhl-10kg",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-04T07:24:56.283Z",
-      "lastSuccessAt": "2026-12-04T07:24:56.283Z",
+      "lastCheckedAt": "2026-12-04T11:22:54.456Z",
+      "lastSuccessAt": "2026-12-04T11:22:54.456Z",
       "lastChangedAt": "2026-11-21T06:29:59.484Z",
       "monitorStatus": "ok",
       "price": 53.85,
@@ -434,7 +434,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "00e8c4c60de9adc7c81663cf9d3a8d52b924efb0b9d8e7d909fef4bf2b364d8d",
+      "contentHash": "6eb5f0247ab860f109ae61e8d2e976d07be067743b6d5a5a58eed92e5d491253",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.reichelt.com/ie/en/shop/product/pliers_wrench_250_mm_sw_up_to_46_mm-29233",
@@ -470,8 +470,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-04T07:24:53.624Z",
-      "lastSuccessAt": "2026-12-04T07:24:53.624Z",
+      "lastCheckedAt": "2026-12-04T11:22:51.315Z",
+      "lastSuccessAt": "2026-12-04T11:22:51.315Z",
       "lastChangedAt": "2026-10-07T08:41:16.011Z",
       "monitorStatus": "ok",
       "price": 81.95,
@@ -481,7 +481,7 @@
       "shipsToIreland": null,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "3131a2e2853531cc64adb9adaeefd73a6698d9637cbf6b0354c587cb16647601",
+      "contentHash": "9d03df11aef3d42a429bbf47323601355fc79ba61c46b08c6dd951311fe8498b",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.toolfix.ie/c/knipex/185/perpage_240",
