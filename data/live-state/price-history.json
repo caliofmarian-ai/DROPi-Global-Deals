@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T01:38:26.850Z",
+  "generatedAt": "2026-12-05T06:30:53.970Z",
   "products": {
     "__shipping__": [
       {
@@ -149,6 +149,18 @@
       }
     ],
     "shimano-cnhg701-11-116": [
+      {
+        "sourceId": "halfords-ie-cnhg701-116",
+        "offerKind": "ireland_offer",
+        "checkedAt": "2026-12-05T06:30:53.970Z",
+        "eventType": "changed",
+        "monitorStatus": "ok",
+        "price": 26.4,
+        "currency": "EUR",
+        "availability": "in_stock",
+        "shippingToIreland": null,
+        "contentHash": "a881c90870c2caaf4c1e622ff057b1f2d3f176d83e4456bccc50f1e408227c8d"
+      },
       {
         "sourceId": "bike24-ie-cnhg701-116",
         "offerKind": "source_offer",

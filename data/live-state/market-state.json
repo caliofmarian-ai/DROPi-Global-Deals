@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T05:22:44.340Z",
+  "generatedAt": "2026-12-05T06:30:58.444Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -102,18 +102,18 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-05T03:25:03.762Z",
-      "lastSuccessAt": "2026-12-05T03:25:03.762Z",
-      "lastChangedAt": "2026-09-16T18:33:46.668Z",
+      "lastCheckedAt": "2026-12-05T06:30:53.970Z",
+      "lastSuccessAt": "2026-12-05T06:30:53.970Z",
+      "lastChangedAt": "2026-12-05T06:30:53.970Z",
       "monitorStatus": "ok",
-      "price": 25.17,
+      "price": 26.4,
       "currency": "EUR",
       "availability": "in_stock",
       "shippingToIreland": null,
       "shipsToIreland": null,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "bda32e9fdb18d3ce9c9975d5818d05bb27091027bc835b7c951ac1117d36084c",
+      "contentHash": "a881c90870c2caaf4c1e622ff057b1f2d3f176d83e4456bccc50f1e408227c8d",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.halfords.ie/cycling/gears-drivetrain-cables/shimano-xt%2Fultegra-cn-hg701-11-speed-chain%2C-116-links-730667.html",
@@ -122,7 +122,7 @@
         "mpn": "4524667906803",
         "gtin": null
       },
-      "rawPrice": 25.17
+      "rawPrice": 26.4
     },
     "bike24-ie-cnhg701-116": {
       "sourceId": "bike24-ie-cnhg701-116",
@@ -245,8 +245,8 @@
         "shippingSourceId": "canyon-shipping-ie-gear",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-05T02:26:09.414Z",
-      "lastSuccessAt": "2026-12-05T02:26:09.414Z",
+      "lastCheckedAt": "2026-12-05T06:30:57.314Z",
+      "lastSuccessAt": "2026-12-05T06:30:57.314Z",
       "lastChangedAt": "2026-12-03T01:38:26.850Z",
       "monitorStatus": "ok",
       "price": 65.99,
@@ -256,7 +256,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "1c4afd58606c424b0a6e5621684608cec14c342cceebddbbc5ccc63a320a877a",
+      "contentHash": "94a8d50457eb5e59e31ad7801cd58b9ee449a556c5ed4f1df05665918d10f816",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.canyon.com/en-ie/gear/bike-parts/drivetrain/cassettes/shimano-ultegra-cs-r8000-11-speed-cassette/9100584.html?dwvar_9100584_pv_kassette=11-30+11S",
@@ -423,8 +423,8 @@
         "shippingSourceId": "reichelt-shipping-ie-dhl-10kg",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-05T02:26:11.272Z",
-      "lastSuccessAt": "2026-12-05T02:26:11.272Z",
+      "lastCheckedAt": "2026-12-05T06:30:58.444Z",
+      "lastSuccessAt": "2026-12-05T06:30:58.444Z",
       "lastChangedAt": "2026-11-21T06:29:59.484Z",
       "monitorStatus": "ok",
       "price": 53.85,
@@ -434,7 +434,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "bf2073894d8ba26e39079281b1c6da9d6a082175e0bb6ff99de2d424879664cd",
+      "contentHash": "ac1b63b2c90d450728e7a070da53ad5349d531c4224112db148d34b15d296248",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.reichelt.com/ie/en/shop/product/pliers_wrench_250_mm_sw_up_to_46_mm-29233",
@@ -470,8 +470,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-05T02:26:07.415Z",
-      "lastSuccessAt": "2026-12-05T02:26:07.415Z",
+      "lastCheckedAt": "2026-12-05T06:30:55.723Z",
+      "lastSuccessAt": "2026-12-05T06:30:55.723Z",
       "lastChangedAt": "2026-10-07T08:41:16.011Z",
       "monitorStatus": "ok",
       "price": 81.95,
