@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T19:33:33.485Z",
+  "generatedAt": "2026-12-07T21:22:43.992Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -102,8 +102,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-07T18:26:23.861Z",
-      "lastSuccessAt": "2026-12-07T18:26:23.861Z",
+      "lastCheckedAt": "2026-12-07T21:22:43.992Z",
+      "lastSuccessAt": "2026-12-07T21:22:43.992Z",
       "lastChangedAt": "2026-12-05T06:30:53.970Z",
       "monitorStatus": "ok",
       "price": 26.4,
@@ -336,8 +336,8 @@
         "currency": "EUR",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-07T14:24:58.851Z",
-      "lastSuccessAt": "2026-12-07T14:24:58.851Z",
+      "lastCheckedAt": "2026-12-07T21:22:42.712Z",
+      "lastSuccessAt": "2026-12-07T21:22:42.712Z",
       "lastChangedAt": "2026-11-21T14:22:14.743Z",
       "monitorStatus": "ok",
       "price": null,
@@ -347,7 +347,7 @@
       "shipsToIreland": null,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "5b635a9e0596ebe7ff45aff1cb7dd29305e34e4aee1972619037d183234d0555",
+      "contentHash": "c6e2a52789a649ae12ac19da0e3fdd39f062d3e25e07c4f20de39756a4c3bc5b",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.reichelt.com/ie/en/shop/service/-12_28",
