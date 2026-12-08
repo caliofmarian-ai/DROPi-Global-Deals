@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T03:25:40.845Z",
+  "generatedAt": "2026-12-08T06:32:44.000Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -102,8 +102,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-08T03:25:40.845Z",
-      "lastSuccessAt": "2026-12-08T03:25:40.845Z",
+      "lastCheckedAt": "2026-12-08T06:32:38.788Z",
+      "lastSuccessAt": "2026-12-08T06:32:38.788Z",
       "lastChangedAt": "2026-12-05T06:30:53.970Z",
       "monitorStatus": "ok",
       "price": 26.4,
@@ -113,7 +113,7 @@
       "shipsToIreland": null,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "af685a5e4baf45d3f71ae50d9317866d48a55995e2d17a34775047d9fc4ac975",
+      "contentHash": "88b802be3481541c990fd2f325850e28c2a8133171cda627e6603352bb3b700e",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.halfords.ie/cycling/gears-drivetrain-cables/shimano-xt%2Fultegra-cn-hg701-11-speed-chain%2C-116-links-730667.html",
@@ -245,8 +245,8 @@
         "shippingSourceId": "canyon-shipping-ie-gear",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-08T02:27:04.950Z",
-      "lastSuccessAt": "2026-12-08T02:27:04.950Z",
+      "lastCheckedAt": "2026-12-08T06:32:42.135Z",
+      "lastSuccessAt": "2026-12-08T06:32:42.135Z",
       "lastChangedAt": "2026-12-03T01:38:26.850Z",
       "monitorStatus": "ok",
       "price": 65.99,
@@ -256,7 +256,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "c783c5b8978a7a83caf9b848088c7d7e0a35d6368b43e38e009496e393ff3043",
+      "contentHash": "0ba37a4a2a730fc371e64f90e4ce4dc95e73bb48b1842706bafa3fdb370a249d",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.canyon.com/en-ie/gear/bike-parts/drivetrain/cassettes/shimano-ultegra-cs-r8000-11-speed-cassette/9100584.html?dwvar_9100584_pv_kassette=11-30+11S",
@@ -423,8 +423,8 @@
         "shippingSourceId": "reichelt-shipping-ie-dhl-10kg",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-08T02:27:05.586Z",
-      "lastSuccessAt": "2026-12-08T02:27:05.586Z",
+      "lastCheckedAt": "2026-12-08T06:32:44.000Z",
+      "lastSuccessAt": "2026-12-08T06:32:44.000Z",
       "lastChangedAt": "2026-11-21T06:29:59.484Z",
       "monitorStatus": "ok",
       "price": 53.85,
@@ -434,7 +434,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "6e752a8731f83ac4b194e8bccf1b76b4308aa7c1a0bd9f6030f937168153e479",
+      "contentHash": "ae3b41d9fa7c63e5349ec3c2b9c7a019cc414b65c018e0d72a5c9b8a79e06446",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.reichelt.com/ie/en/shop/product/pliers_wrench_250_mm_sw_up_to_46_mm-29233",
@@ -470,8 +470,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-08T02:27:02.947Z",
-      "lastSuccessAt": "2026-12-08T02:27:02.947Z",
+      "lastCheckedAt": "2026-12-08T06:32:40.249Z",
+      "lastSuccessAt": "2026-12-08T06:32:40.249Z",
       "lastChangedAt": "2026-10-07T08:41:16.011Z",
       "monitorStatus": "ok",
       "price": 81.95,
