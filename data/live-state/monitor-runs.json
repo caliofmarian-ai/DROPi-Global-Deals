@@ -1,7 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T14:27:06.166Z",
+  "generatedAt": "2026-12-09T15:26:31.155Z",
   "runs": [
+    {
+      "status": "completed",
+      "startedAt": "2026-12-09T15:26:29.697Z",
+      "finishedAt": "2026-12-09T15:26:31.155Z",
+      "sourcesDue": 1,
+      "checked": 1,
+      "changed": 0,
+      "failed": 0,
+      "results": [
+        {
+          "sourceId": "halfords-ie-cnhg701-116",
+          "status": "ok",
+          "changed": false,
+          "price": 26.4,
+          "shippingToIreland": null,
+          "error": null
+        }
+      ]
+    },
     {
       "status": "completed",
       "startedAt": "2026-12-09T14:27:06.165Z",
@@ -2190,16 +2209,6 @@
           "error": null
         }
       ]
-    },
-    {
-      "status": "completed",
-      "startedAt": "2026-12-05T11:22:29.949Z",
-      "finishedAt": "2026-12-05T11:22:29.949Z",
-      "sourcesDue": 0,
-      "checked": 0,
-      "changed": 0,
-      "failed": 0,
-      "results": []
     }
   ]
 }
