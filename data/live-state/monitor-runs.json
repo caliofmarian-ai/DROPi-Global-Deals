@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T20:24:49.262Z",
+  "generatedAt": "2026-12-10T21:25:06.399Z",
   "runs": [
+    {
+      "status": "completed",
+      "startedAt": "2026-12-10T21:25:03.753Z",
+      "finishedAt": "2026-12-10T21:25:06.399Z",
+      "sourcesDue": 2,
+      "checked": 2,
+      "changed": 0,
+      "failed": 0,
+      "results": [
+        {
+          "sourceId": "canyon-shipping-ie-gear",
+          "status": "ok",
+          "changed": false,
+          "price": null,
+          "shippingToIreland": 9.95,
+          "error": null
+        },
+        {
+          "sourceId": "reichelt-shipping-ie-dhl-10kg",
+          "status": "ok",
+          "changed": false,
+          "price": null,
+          "shippingToIreland": 9.95,
+          "error": null
+        }
+      ]
+    },
     {
       "status": "completed",
       "startedAt": "2026-12-10T20:24:44.198Z",
@@ -2204,16 +2231,6 @@
           "error": null
         }
       ]
-    },
-    {
-      "status": "completed",
-      "startedAt": "2026-12-06T17:22:05.657Z",
-      "finishedAt": "2026-12-06T17:22:05.658Z",
-      "sourcesDue": 0,
-      "checked": 0,
-      "changed": 0,
-      "failed": 0,
-      "results": []
     }
   ]
 }
