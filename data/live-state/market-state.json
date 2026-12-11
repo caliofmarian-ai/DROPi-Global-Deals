@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T04:29:07.449Z",
+  "generatedAt": "2026-12-11T06:39:48.066Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -102,8 +102,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-11T03:30:58.789Z",
-      "lastSuccessAt": "2026-12-11T03:30:58.789Z",
+      "lastCheckedAt": "2026-12-11T06:39:48.066Z",
+      "lastSuccessAt": "2026-12-11T06:39:48.066Z",
       "lastChangedAt": "2026-12-05T06:30:53.970Z",
       "monitorStatus": "ok",
       "price": 26.4,
@@ -113,7 +113,7 @@
       "shipsToIreland": null,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "2ba0eade3ad03f64d177327656e9bdd59fb34618ef46e2099dd2f08d3367782d",
+      "contentHash": "5f174ec540562480c730677cfb32e6e1ecc428d39273f6c7ba1b20e8f5cf3ffa",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.halfords.ie/cycling/gears-drivetrain-cables/shimano-xt%2Fultegra-cn-hg701-11-speed-chain%2C-116-links-730667.html",
