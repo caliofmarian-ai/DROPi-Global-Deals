@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T09:26:12.078Z",
+  "generatedAt": "2026-12-13T12:32:21.206Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -102,8 +102,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-13T09:26:12.078Z",
-      "lastSuccessAt": "2026-12-13T09:26:12.078Z",
+      "lastCheckedAt": "2026-12-13T12:32:17.850Z",
+      "lastSuccessAt": "2026-12-13T12:32:17.850Z",
       "lastChangedAt": "2026-12-05T06:30:53.970Z",
       "monitorStatus": "ok",
       "price": 26.4,
@@ -245,8 +245,8 @@
         "shippingSourceId": "canyon-shipping-ie-gear",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-13T08:29:42.011Z",
-      "lastSuccessAt": "2026-12-13T08:29:42.011Z",
+      "lastCheckedAt": "2026-12-13T12:32:20.361Z",
+      "lastSuccessAt": "2026-12-13T12:32:20.361Z",
       "lastChangedAt": "2026-12-03T01:38:26.850Z",
       "monitorStatus": "ok",
       "price": 65.99,
@@ -423,8 +423,8 @@
         "shippingSourceId": "reichelt-shipping-ie-dhl-10kg",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-13T08:29:42.996Z",
-      "lastSuccessAt": "2026-12-13T08:29:42.996Z",
+      "lastCheckedAt": "2026-12-13T12:32:21.206Z",
+      "lastSuccessAt": "2026-12-13T12:32:21.206Z",
       "lastChangedAt": "2026-11-21T06:29:59.484Z",
       "monitorStatus": "ok",
       "price": 53.85,
@@ -434,7 +434,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "9832904843086bbad02ff0068387a78ebdd1131d81bd62262ceacbbf827a2aa1",
+      "contentHash": "ede0a4158384291ca4d04c6e85b636c7e9604e7fb3a9704efae71abc358641d7",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.reichelt.com/ie/en/shop/product/pliers_wrench_250_mm_sw_up_to_46_mm-29233",
@@ -470,8 +470,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-13T08:29:40.310Z",
-      "lastSuccessAt": "2026-12-13T08:29:40.310Z",
+      "lastCheckedAt": "2026-12-13T12:32:18.732Z",
+      "lastSuccessAt": "2026-12-13T12:32:18.732Z",
       "lastChangedAt": "2026-10-07T08:41:16.011Z",
       "monitorStatus": "ok",
       "price": 81.95,
