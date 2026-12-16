@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T00:40:39.283Z",
+  "generatedAt": "2026-12-16T02:23:16.070Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -423,8 +423,8 @@
         "shippingSourceId": "reichelt-shipping-ie-dhl-10kg",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-15T22:26:22.224Z",
-      "lastSuccessAt": "2026-12-15T22:26:22.224Z",
+      "lastCheckedAt": "2026-12-16T02:23:16.070Z",
+      "lastSuccessAt": "2026-12-16T02:23:16.070Z",
       "lastChangedAt": "2026-12-15T22:26:22.224Z",
       "monitorStatus": "ok",
       "price": 53.85,
@@ -434,7 +434,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "c4b3c734c1557ee8bb546e10fae94bdf0e5c97bf61298eb5c3c38a3747ddb824",
+      "contentHash": "9f2ebc20da3b6f9d1c5a15c09963b42a73f89e30c5dae37b85e23a1656f77722",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.reichelt.com/ie/en/shop/product/pliers_wrench_250_mm_sw_up_to_46_mm-29233",
