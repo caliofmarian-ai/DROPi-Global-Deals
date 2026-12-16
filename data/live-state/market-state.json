@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T04:23:32.402Z",
+  "generatedAt": "2026-12-16T06:29:14.616Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -102,8 +102,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-16T03:23:06.297Z",
-      "lastSuccessAt": "2026-12-16T03:23:06.297Z",
+      "lastCheckedAt": "2026-12-16T06:29:13.363Z",
+      "lastSuccessAt": "2026-12-16T06:29:13.363Z",
       "lastChangedAt": "2026-12-05T06:30:53.970Z",
       "monitorStatus": "ok",
       "price": 26.4,
@@ -113,7 +113,7 @@
       "shipsToIreland": null,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "7a5e08551b03501d857b011524e5bc2e265691500540e6adb30f492c13f30519",
+      "contentHash": "d48337f3e28e8b031c459fbbb61c518d44e4c4c744e75aa6ad045a9ec45bc0c6",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.halfords.ie/cycling/gears-drivetrain-cables/shimano-xt%2Fultegra-cn-hg701-11-speed-chain%2C-116-links-730667.html",
@@ -423,8 +423,8 @@
         "shippingSourceId": "reichelt-shipping-ie-dhl-10kg",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-16T02:23:16.070Z",
-      "lastSuccessAt": "2026-12-16T02:23:16.070Z",
+      "lastCheckedAt": "2026-12-16T06:29:14.616Z",
+      "lastSuccessAt": "2026-12-16T06:29:14.616Z",
       "lastChangedAt": "2026-12-15T22:26:22.224Z",
       "monitorStatus": "ok",
       "price": 53.85,
@@ -434,7 +434,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "9f2ebc20da3b6f9d1c5a15c09963b42a73f89e30c5dae37b85e23a1656f77722",
+      "contentHash": "9c0dd74bd78187c2119482bc3806d314a2e55b99cf014d902e5dceb4f6013b40",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.reichelt.com/ie/en/shop/product/pliers_wrench_250_mm_sw_up_to_46_mm-29233",
