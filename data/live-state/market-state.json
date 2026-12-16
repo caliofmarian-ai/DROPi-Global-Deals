@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T03:23:06.297Z",
+  "generatedAt": "2026-12-16T04:23:32.402Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -60,8 +60,8 @@
         "currency": "EUR",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-15T21:25:42.566Z",
-      "lastSuccessAt": "2026-12-15T21:25:42.566Z",
+      "lastCheckedAt": "2026-12-16T04:23:26.519Z",
+      "lastSuccessAt": "2026-12-16T04:23:26.519Z",
       "lastChangedAt": "2026-09-16T18:33:45.805Z",
       "monitorStatus": "ok",
       "price": null,
@@ -71,7 +71,7 @@
       "shipsToIreland": null,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "88aa43cd5a9fb1d4fffcd6f3356a0e6a2f5c2a9bd91362c21cb1c3e362c43252",
+      "contentHash": "048db77af7fb3a8b70124cad92e44486b62ed5d4a44a5de1dc87191f441abb8b",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.canyon.com/en-ie/customer-service/shipping-delivery/shipping.html",
@@ -245,8 +245,8 @@
         "shippingSourceId": "canyon-shipping-ie-gear",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-16T00:40:39.283Z",
-      "lastSuccessAt": "2026-12-16T00:40:39.283Z",
+      "lastCheckedAt": "2026-12-16T04:23:32.402Z",
+      "lastSuccessAt": "2026-12-16T04:23:32.402Z",
       "lastChangedAt": "2026-12-03T01:38:26.850Z",
       "monitorStatus": "ok",
       "price": 65.99,
@@ -256,7 +256,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "ec91192057174c23091750d6594282a4a7cac2863a40823c0dda058ab139014c",
+      "contentHash": "370c97d9d1afdd7254281c3eb9637b864cb61da8cac3202b475cc20275582760",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.canyon.com/en-ie/gear/bike-parts/drivetrain/cassettes/shimano-ultegra-cs-r8000-11-speed-cassette/9100584.html?dwvar_9100584_pv_kassette=11-30+11S",
@@ -336,8 +336,8 @@
         "currency": "EUR",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-15T21:25:43.291Z",
-      "lastSuccessAt": "2026-12-15T21:25:43.291Z",
+      "lastCheckedAt": "2026-12-16T04:23:28.374Z",
+      "lastSuccessAt": "2026-12-16T04:23:28.374Z",
       "lastChangedAt": "2026-11-21T14:22:14.743Z",
       "monitorStatus": "ok",
       "price": null,
@@ -347,7 +347,7 @@
       "shipsToIreland": null,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "c9665aad02af49ca55ab436e56bd8498968368fbd60311cca412cdf85f7161d6",
+      "contentHash": "ff15706bfdfaf0bdbfcec228034661aaef089179cd06c122c9c7180fb73308e1",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.reichelt.com/ie/en/shop/service/-12_28",
@@ -470,8 +470,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-16T00:40:38.103Z",
-      "lastSuccessAt": "2026-12-16T00:40:38.103Z",
+      "lastCheckedAt": "2026-12-16T04:23:30.453Z",
+      "lastSuccessAt": "2026-12-16T04:23:30.453Z",
       "lastChangedAt": "2026-10-07T08:41:16.011Z",
       "monitorStatus": "ok",
       "price": 81.95,
