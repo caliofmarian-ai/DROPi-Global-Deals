@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T10:22:18.126Z",
+  "generatedAt": "2026-12-16T11:22:00.734Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -60,8 +60,8 @@
         "currency": "EUR",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-16T04:23:26.519Z",
-      "lastSuccessAt": "2026-12-16T04:23:26.519Z",
+      "lastCheckedAt": "2026-12-16T11:22:00.091Z",
+      "lastSuccessAt": "2026-12-16T11:22:00.091Z",
       "lastChangedAt": "2026-09-16T18:33:45.805Z",
       "monitorStatus": "ok",
       "price": null,
@@ -71,7 +71,7 @@
       "shipsToIreland": null,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "048db77af7fb3a8b70124cad92e44486b62ed5d4a44a5de1dc87191f441abb8b",
+      "contentHash": "f43b6ddf83e37535a1debb9947085225a815e064d90e9bf44e354cc58f366248",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.canyon.com/en-ie/customer-service/shipping-delivery/shipping.html",
@@ -336,8 +336,8 @@
         "currency": "EUR",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-16T04:23:28.374Z",
-      "lastSuccessAt": "2026-12-16T04:23:28.374Z",
+      "lastCheckedAt": "2026-12-16T11:22:00.734Z",
+      "lastSuccessAt": "2026-12-16T11:22:00.734Z",
       "lastChangedAt": "2026-11-21T14:22:14.743Z",
       "monitorStatus": "ok",
       "price": null,
@@ -347,7 +347,7 @@
       "shipsToIreland": null,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "ff15706bfdfaf0bdbfcec228034661aaef089179cd06c122c9c7180fb73308e1",
+      "contentHash": "a0bedbc0a9e2c8ee52a34407a75d2b54e168b108deebad75e1fbbe0d70c93655",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.reichelt.com/ie/en/shop/service/-12_28",
