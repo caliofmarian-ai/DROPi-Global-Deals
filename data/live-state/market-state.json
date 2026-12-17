@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T00:37:43.863Z",
+  "generatedAt": "2026-12-17T03:22:22.380Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -102,8 +102,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-17T00:37:39.363Z",
-      "lastSuccessAt": "2026-12-17T00:37:39.363Z",
+      "lastCheckedAt": "2026-12-17T03:22:22.380Z",
+      "lastSuccessAt": "2026-12-17T03:22:22.380Z",
       "lastChangedAt": "2026-12-05T06:30:53.970Z",
       "monitorStatus": "ok",
       "price": 26.4,
