@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T22:21:40.316Z",
+  "generatedAt": "2026-12-18T23:21:21.155Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -60,8 +60,8 @@
         "currency": "EUR",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-18T16:22:01.220Z",
-      "lastSuccessAt": "2026-12-18T16:22:01.220Z",
+      "lastCheckedAt": "2026-12-18T23:21:17.598Z",
+      "lastSuccessAt": "2026-12-18T23:21:17.598Z",
       "lastChangedAt": "2026-09-16T18:33:45.805Z",
       "monitorStatus": "ok",
       "price": null,
@@ -71,7 +71,7 @@
       "shipsToIreland": null,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "bb288425d70a16d8dbcf3526c5e28036a6035ae5eced43f9ec1604a1fee0b90f",
+      "contentHash": "3c8bcdfb4343f8cf347182d6faacc95228647ed8c2885910dd6cf01b011f9e42",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.canyon.com/en-ie/customer-service/shipping-delivery/shipping.html",
@@ -102,8 +102,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-18T20:22:04.397Z",
-      "lastSuccessAt": "2026-12-18T20:22:04.397Z",
+      "lastCheckedAt": "2026-12-18T23:21:21.155Z",
+      "lastSuccessAt": "2026-12-18T23:21:21.155Z",
       "lastChangedAt": "2026-12-05T06:30:53.970Z",
       "monitorStatus": "ok",
       "price": 26.4,
@@ -336,8 +336,8 @@
         "currency": "EUR",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-18T16:22:02.239Z",
-      "lastSuccessAt": "2026-12-18T16:22:02.239Z",
+      "lastCheckedAt": "2026-12-18T23:21:19.615Z",
+      "lastSuccessAt": "2026-12-18T23:21:19.615Z",
       "lastChangedAt": "2026-11-21T14:22:14.743Z",
       "monitorStatus": "ok",
       "price": null,
@@ -347,7 +347,7 @@
       "shipsToIreland": null,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "efad8e10727dc7db9509f385136ba74a52c37edc0ef640ac34a3d16eba3e66ed",
+      "contentHash": "5a8c7adf52442f7562286c2782aeeee352ed3c10eba9be23d7ad716833f8e217",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.reichelt.com/ie/en/shop/service/-12_28",
