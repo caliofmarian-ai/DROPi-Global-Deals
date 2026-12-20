@@ -1,8 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T18:24:34.162Z",
+  "generatedAt": "2026-12-20T01:21:45.376Z",
   "products": {
     "__shipping__": [
+      {
+        "sourceId": "reichelt-shipping-ie-dhl-10kg",
+        "offerKind": "shipping_tariff",
+        "checkedAt": "2026-12-20T01:21:45.376Z",
+        "eventType": "changed",
+        "monitorStatus": "http_403",
+        "price": null,
+        "currency": "EUR",
+        "availability": "n/a",
+        "shippingToIreland": 9.95,
+        "contentHash": "8f9fd1b704dfa98ef1112fc5934d7dab1349aa38be68fabe98a48d3df5e81dbc"
+      },
       {
         "sourceId": "reichelt-shipping-ie-dhl-10kg",
         "offerKind": "shipping_tariff",
