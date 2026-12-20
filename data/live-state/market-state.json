@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T15:23:51.611Z",
+  "generatedAt": "2026-12-20T16:26:45.115Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -245,8 +245,8 @@
         "shippingSourceId": "canyon-shipping-ie-gear",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-20T13:26:06.388Z",
-      "lastSuccessAt": "2026-12-20T13:26:06.388Z",
+      "lastCheckedAt": "2026-12-20T16:26:43.677Z",
+      "lastSuccessAt": "2026-12-20T16:26:43.677Z",
       "lastChangedAt": "2026-12-03T01:38:26.850Z",
       "monitorStatus": "ok",
       "price": 65.99,
@@ -256,7 +256,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "be6e64a29a03c7eedb4a706095495dbb6017ebe5441747640e7a7cf7fbd60216",
+      "contentHash": "659114f2b553811d64fe6a7c59a83f439bfb769c9a22311c4c3cebfaf118536a",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.canyon.com/en-ie/gear/bike-parts/drivetrain/cassettes/shimano-ultegra-cs-r8000-11-speed-cassette/9100584.html?dwvar_9100584_pv_kassette=11-30+11S",
@@ -423,8 +423,8 @@
         "shippingSourceId": "reichelt-shipping-ie-dhl-10kg",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-20T12:24:29.095Z",
-      "lastSuccessAt": "2026-12-20T12:24:29.095Z",
+      "lastCheckedAt": "2026-12-20T16:26:45.115Z",
+      "lastSuccessAt": "2026-12-20T16:26:45.115Z",
       "lastChangedAt": "2026-12-18T18:24:34.162Z",
       "monitorStatus": "ok",
       "price": 53.85,
@@ -434,7 +434,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "f3f1a9bd833839e8bfa1cbc70ee16547423ce70c45b7dad099e6f01a2d1000ef",
+      "contentHash": "af6b9f08d2cb9c7dd99aaa805b3664676343266d7c321a31e5ef88aef3b3e2cc",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.reichelt.com/ie/en/shop/product/pliers_wrench_250_mm_sw_up_to_46_mm-29233",
@@ -470,8 +470,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-20T13:26:04.708Z",
-      "lastSuccessAt": "2026-12-20T13:26:04.708Z",
+      "lastCheckedAt": "2026-12-20T16:26:41.903Z",
+      "lastSuccessAt": "2026-12-20T16:26:41.903Z",
       "lastChangedAt": "2026-10-07T08:41:16.011Z",
       "monitorStatus": "ok",
       "price": 81.95,
