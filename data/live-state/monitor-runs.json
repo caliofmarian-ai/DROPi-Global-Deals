@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T13:26:07.874Z",
+  "generatedAt": "2026-12-20T14:23:37.620Z",
   "runs": [
+    {
+      "status": "completed",
+      "startedAt": "2026-12-20T14:23:37.620Z",
+      "finishedAt": "2026-12-20T14:23:37.620Z",
+      "sourcesDue": 0,
+      "checked": 0,
+      "changed": 0,
+      "failed": 0,
+      "results": []
+    },
     {
       "status": "completed",
       "startedAt": "2026-12-20T13:26:02.936Z",
@@ -2258,25 +2268,6 @@
           "changed": false,
           "price": null,
           "shippingToIreland": 9.95,
-          "error": null
-        }
-      ]
-    },
-    {
-      "status": "completed",
-      "startedAt": "2026-12-16T10:22:18.126Z",
-      "finishedAt": "2026-12-16T10:22:19.656Z",
-      "sourcesDue": 1,
-      "checked": 1,
-      "changed": 0,
-      "failed": 0,
-      "results": [
-        {
-          "sourceId": "reichelt-ie-knipex-8603250",
-          "status": "ok",
-          "changed": false,
-          "price": 53.85,
-          "shippingToIreland": null,
           "error": null
         }
       ]
