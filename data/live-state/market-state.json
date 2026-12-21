@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T17:22:20.342Z",
+  "generatedAt": "2026-12-21T18:24:45.066Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -102,8 +102,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-21T15:22:47.144Z",
-      "lastSuccessAt": "2026-12-21T15:22:47.144Z",
+      "lastCheckedAt": "2026-12-21T18:24:43.782Z",
+      "lastSuccessAt": "2026-12-21T18:24:43.782Z",
       "lastChangedAt": "2026-12-05T06:30:53.970Z",
       "monitorStatus": "ok",
       "price": 26.4,
@@ -423,21 +423,27 @@
         "shippingSourceId": "reichelt-shipping-ie-dhl-10kg",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-21T17:22:20.342Z",
-      "lastSuccessAt": "2026-12-21T13:22:28.297Z",
-      "lastChangedAt": "2026-12-21T10:22:18.678Z",
-      "monitorStatus": "http_403",
+      "lastCheckedAt": "2026-12-21T18:24:45.066Z",
+      "lastSuccessAt": "2026-12-21T18:24:45.066Z",
+      "lastChangedAt": "2026-12-21T18:24:45.066Z",
+      "monitorStatus": "ok",
       "price": 53.85,
       "currency": "EUR",
       "availability": "unknown",
       "shippingToIreland": null,
       "shipsToIreland": true,
       "identityStatus": "verified",
-      "httpStatus": 403,
-      "contentHash": "515d85e68c4b02310c4a774a79b3b48c97f782145913e96105a7dbfc8a699a1d",
-      "consecutiveFailures": 1,
-      "errorText": "HTTP 403",
-      "responseUrl": "https://www.reichelt.com/ie/en/shop/product/pliers_wrench_250_mm_sw_up_to_46_mm-29233"
+      "httpStatus": 200,
+      "contentHash": "10a33f4815dcf718e44b0dd84b972e5125e7abaf84a4487a6736dc32d39192fa",
+      "consecutiveFailures": 0,
+      "errorText": null,
+      "responseUrl": "https://www.reichelt.com/ie/en/shop/product/pliers_wrench_250_mm_sw_up_to_46_mm-29233",
+      "extracted": {
+        "sku": null,
+        "mpn": null,
+        "gtin": null
+      },
+      "rawPrice": 53.85
     },
     "toolfix-ie-knipex-8603250": {
       "sourceId": "toolfix-ie-knipex-8603250",
