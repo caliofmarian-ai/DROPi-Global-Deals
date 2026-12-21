@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T18:24:45.066Z",
+  "generatedAt": "2026-12-21T22:22:46.701Z",
   "products": {
     "__shipping__": [
       {
@@ -347,6 +347,18 @@
       }
     ],
     "knipex-8603250": [
+      {
+        "sourceId": "reichelt-ie-knipex-8603250",
+        "offerKind": "source_offer",
+        "checkedAt": "2026-12-21T22:22:46.701Z",
+        "eventType": "changed",
+        "monitorStatus": "http_403",
+        "price": 53.85,
+        "currency": "EUR",
+        "availability": "unknown",
+        "shippingToIreland": null,
+        "contentHash": "10a33f4815dcf718e44b0dd84b972e5125e7abaf84a4487a6736dc32d39192fa"
+      },
       {
         "sourceId": "reichelt-ie-knipex-8603250",
         "offerKind": "source_offer",
