@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T11:22:11.839Z",
+  "generatedAt": "2026-12-22T12:26:51.105Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -336,21 +336,23 @@
         "currency": "EUR",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-22T10:23:46.772Z",
-      "lastSuccessAt": "2026-12-22T03:24:09.156Z",
-      "lastChangedAt": "2026-12-20T11:21:41.781Z",
-      "monitorStatus": "http_403",
+      "lastCheckedAt": "2026-12-22T12:26:49.271Z",
+      "lastSuccessAt": "2026-12-22T12:26:49.271Z",
+      "lastChangedAt": "2026-12-22T12:26:49.271Z",
+      "monitorStatus": "ok",
       "price": null,
       "currency": "EUR",
       "availability": "n/a",
       "shippingToIreland": 9.95,
       "shipsToIreland": null,
       "identityStatus": "verified",
-      "httpStatus": 403,
-      "contentHash": "537d2f871161bc71080d6a511a3c27584ab2b949eb6b34f1874237ae32bdfe97",
-      "consecutiveFailures": 1,
-      "errorText": "HTTP 403",
-      "responseUrl": "https://www.reichelt.com/ie/en/shop/service/-12_28"
+      "httpStatus": 200,
+      "contentHash": "dd94e45fba923038045e5e168dae7bb3bcb65c50373bc7617cb8ab7f4620d984",
+      "consecutiveFailures": 0,
+      "errorText": null,
+      "responseUrl": "https://www.reichelt.com/ie/en/shop/service/-12_28",
+      "extracted": null,
+      "rawPrice": null
     },
     "autodoc-ie-knipex-8603250": {
       "sourceId": "autodoc-ie-knipex-8603250",
@@ -421,8 +423,8 @@
         "shippingSourceId": "reichelt-shipping-ie-dhl-10kg",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-22T08:25:27.297Z",
-      "lastSuccessAt": "2026-12-22T08:25:27.297Z",
+      "lastCheckedAt": "2026-12-22T12:26:51.105Z",
+      "lastSuccessAt": "2026-12-22T12:26:51.105Z",
       "lastChangedAt": "2026-12-22T04:24:14.355Z",
       "monitorStatus": "ok",
       "price": 53.85,
@@ -432,7 +434,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "44873a07dc6151a1795e13b0c05c1611100b5eba9b1d82249e84d71d9437e934",
+      "contentHash": "a3d4e20279e251bb7c37282ec0b0729363dbbb0a234bd331949de83478955256",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.reichelt.com/ie/en/shop/product/pliers_wrench_250_mm_sw_up_to_46_mm-29233",
