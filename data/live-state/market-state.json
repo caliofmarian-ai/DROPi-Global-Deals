@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T10:23:49.021Z",
+  "generatedAt": "2026-12-22T11:22:11.839Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -60,8 +60,8 @@
         "currency": "EUR",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-22T04:24:12.833Z",
-      "lastSuccessAt": "2026-12-22T04:24:12.833Z",
+      "lastCheckedAt": "2026-12-22T11:22:10.154Z",
+      "lastSuccessAt": "2026-12-22T11:22:10.154Z",
       "lastChangedAt": "2026-09-16T18:33:45.805Z",
       "monitorStatus": "ok",
       "price": null,
@@ -71,7 +71,7 @@
       "shipsToIreland": null,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "92711a32f00c895cfac65b51050ea68cdf6516235890ccad0b9a1f59f23d5c61",
+      "contentHash": "bb07617f0ea13384488733ea6a55baac101826dfb9d86d5e20a79013945f34f9",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.canyon.com/en-ie/customer-service/shipping-delivery/shipping.html",
@@ -102,8 +102,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-22T08:25:26.326Z",
-      "lastSuccessAt": "2026-12-22T08:25:26.326Z",
+      "lastCheckedAt": "2026-12-22T11:22:11.839Z",
+      "lastSuccessAt": "2026-12-22T11:22:11.839Z",
       "lastChangedAt": "2026-12-05T06:30:53.970Z",
       "monitorStatus": "ok",
       "price": 26.4,
