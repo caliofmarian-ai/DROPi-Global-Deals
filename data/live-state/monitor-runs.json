@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T22:22:08.325Z",
+  "generatedAt": "2026-12-22T23:21:42.845Z",
   "runs": [
+    {
+      "status": "completed",
+      "startedAt": "2026-12-22T23:21:42.845Z",
+      "finishedAt": "2026-12-22T23:21:42.845Z",
+      "sourcesDue": 0,
+      "checked": 0,
+      "changed": 0,
+      "failed": 0,
+      "results": []
+    },
     {
       "status": "completed",
       "startedAt": "2026-12-22T22:22:03.801Z",
@@ -2278,16 +2288,6 @@
           "error": null
         }
       ]
-    },
-    {
-      "status": "completed",
-      "startedAt": "2026-12-18T19:21:40.540Z",
-      "finishedAt": "2026-12-18T19:21:40.540Z",
-      "sourcesDue": 0,
-      "checked": 0,
-      "changed": 0,
-      "failed": 0,
-      "results": []
     }
   ]
 }
