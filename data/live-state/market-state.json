@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T17:22:19.786Z",
+  "generatedAt": "2026-12-22T18:25:01.119Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -102,8 +102,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-22T15:23:39.309Z",
-      "lastSuccessAt": "2026-12-22T15:23:39.309Z",
+      "lastCheckedAt": "2026-12-22T18:24:59.027Z",
+      "lastSuccessAt": "2026-12-22T18:24:59.027Z",
       "lastChangedAt": "2026-12-05T06:30:53.970Z",
       "monitorStatus": "ok",
       "price": 26.4,
@@ -245,8 +245,8 @@
         "shippingSourceId": "canyon-shipping-ie-gear",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-22T14:23:02.229Z",
-      "lastSuccessAt": "2026-12-22T14:23:02.229Z",
+      "lastCheckedAt": "2026-12-22T18:25:01.119Z",
+      "lastSuccessAt": "2026-12-22T18:25:01.119Z",
       "lastChangedAt": "2026-12-03T01:38:26.850Z",
       "monitorStatus": "ok",
       "price": 65.99,
@@ -256,7 +256,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "53d47fac44a34975243fd6257f4b4437e99d49b87bec2ee2cded848522049a8b",
+      "contentHash": "7ef6845ba9aad84fa5a7fb8ce96972db34e34b49b2b67a59ce3652a2603e9bb3",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.canyon.com/en-ie/gear/bike-parts/drivetrain/cassettes/shimano-ultegra-cs-r8000-11-speed-cassette/9100584.html?dwvar_9100584_pv_kassette=11-30+11S",
@@ -470,8 +470,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-22T14:23:00.607Z",
-      "lastSuccessAt": "2026-12-22T14:23:00.607Z",
+      "lastCheckedAt": "2026-12-22T18:24:59.596Z",
+      "lastSuccessAt": "2026-12-22T18:24:59.596Z",
       "lastChangedAt": "2026-10-07T08:41:16.011Z",
       "monitorStatus": "ok",
       "price": 81.95,
