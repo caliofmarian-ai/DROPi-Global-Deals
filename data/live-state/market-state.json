@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T06:31:33.992Z",
+  "generatedAt": "2026-12-23T07:24:35.968Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -60,8 +60,8 @@
         "currency": "EUR",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-23T00:39:18.898Z",
-      "lastSuccessAt": "2026-12-23T00:39:18.898Z",
+      "lastCheckedAt": "2026-12-23T07:24:35.439Z",
+      "lastSuccessAt": "2026-12-23T07:24:35.439Z",
       "lastChangedAt": "2026-09-16T18:33:45.805Z",
       "monitorStatus": "ok",
       "price": null,
@@ -71,7 +71,7 @@
       "shipsToIreland": null,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "7355889936263ab45423d0c4d1b03c13b5a8b7f1c2c36668123d82039814ea71",
+      "contentHash": "cc32705bb0b60e80b2c3093893754003f209ed0dbf45e0f1bfa3daa3ad5bd382",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.canyon.com/en-ie/customer-service/shipping-delivery/shipping.html",
@@ -423,8 +423,8 @@
         "shippingSourceId": "reichelt-shipping-ie-dhl-10kg",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-23T04:24:26.130Z",
-      "lastSuccessAt": "2026-12-23T04:24:26.130Z",
+      "lastCheckedAt": "2026-12-23T07:24:35.968Z",
+      "lastSuccessAt": "2026-12-23T07:24:35.968Z",
       "lastChangedAt": "2026-12-22T04:24:14.355Z",
       "monitorStatus": "ok",
       "price": 53.85,
@@ -434,7 +434,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "6e899f9c58ec547c2f623c564e3248a5590e4c45a51efa469ae827dc3f617c1b",
+      "contentHash": "295212a824db3bf4e2b1d34ea162e49bf7bbf244878e34c01fdbc128b5b71dbf",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.reichelt.com/ie/en/shop/product/pliers_wrench_250_mm_sw_up_to_46_mm-29233",
