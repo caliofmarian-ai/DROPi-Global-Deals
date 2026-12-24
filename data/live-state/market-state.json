@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T03:24:48.898Z",
+  "generatedAt": "2026-12-24T04:24:41.322Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -245,8 +245,8 @@
         "shippingSourceId": "canyon-shipping-ie-gear",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-24T01:22:58.142Z",
-      "lastSuccessAt": "2026-12-24T01:22:58.142Z",
+      "lastCheckedAt": "2026-12-24T04:24:40.432Z",
+      "lastSuccessAt": "2026-12-24T04:24:40.432Z",
       "lastChangedAt": "2026-12-03T01:38:26.850Z",
       "monitorStatus": "ok",
       "price": 65.99,
@@ -423,8 +423,8 @@
         "shippingSourceId": "reichelt-shipping-ie-dhl-10kg",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-24T01:22:59.777Z",
-      "lastSuccessAt": "2026-12-24T01:22:59.777Z",
+      "lastCheckedAt": "2026-12-24T04:24:41.322Z",
+      "lastSuccessAt": "2026-12-24T04:24:41.322Z",
       "lastChangedAt": "2026-12-22T04:24:14.355Z",
       "monitorStatus": "ok",
       "price": 53.85,
@@ -434,7 +434,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "5652bae41aec68a23340ba78180e9493d47c518c607de9b5095f284a63dd3c75",
+      "contentHash": "4994c95a2382394efb2a1690d09b725855c5f41a472bb1bf674e475de4c8a149",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.reichelt.com/ie/en/shop/product/pliers_wrench_250_mm_sw_up_to_46_mm-29233",
@@ -470,8 +470,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-24T01:22:56.467Z",
-      "lastSuccessAt": "2026-12-24T01:22:56.467Z",
+      "lastCheckedAt": "2026-12-24T04:24:38.846Z",
+      "lastSuccessAt": "2026-12-24T04:24:38.846Z",
       "lastChangedAt": "2026-10-07T08:41:16.011Z",
       "monitorStatus": "ok",
       "price": 81.95,
