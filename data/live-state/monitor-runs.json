@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T04:24:42.519Z",
+  "generatedAt": "2026-12-24T05:22:57.429Z",
   "runs": [
+    {
+      "status": "completed",
+      "startedAt": "2026-12-24T05:22:57.429Z",
+      "finishedAt": "2026-12-24T05:22:57.429Z",
+      "sourcesDue": 0,
+      "checked": 0,
+      "changed": 0,
+      "failed": 0,
+      "results": []
+    },
     {
       "status": "completed",
       "startedAt": "2026-12-24T04:24:38.845Z",
@@ -2273,41 +2283,6 @@
           "status": "ok",
           "changed": false,
           "price": 65.99,
-          "shippingToIreland": null,
-          "error": null
-        }
-      ]
-    },
-    {
-      "status": "completed",
-      "startedAt": "2026-12-20T01:21:44.719Z",
-      "finishedAt": "2026-12-20T01:21:47.460Z",
-      "sourcesDue": 3,
-      "checked": 3,
-      "changed": 1,
-      "failed": 1,
-      "results": [
-        {
-          "sourceId": "canyon-shipping-ie-gear",
-          "status": "ok",
-          "changed": false,
-          "price": null,
-          "shippingToIreland": 9.95,
-          "error": null
-        },
-        {
-          "sourceId": "reichelt-shipping-ie-dhl-10kg",
-          "status": "http_403",
-          "changed": true,
-          "price": null,
-          "shippingToIreland": null,
-          "error": "HTTP 403"
-        },
-        {
-          "sourceId": "halfords-ie-cnhg701-116",
-          "status": "ok",
-          "changed": false,
-          "price": 26.4,
           "shippingToIreland": null,
           "error": null
         }
