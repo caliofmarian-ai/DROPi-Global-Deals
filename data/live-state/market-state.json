@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T10:24:01.004Z",
+  "generatedAt": "2026-12-24T12:27:17.278Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -102,8 +102,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-24T09:22:48.177Z",
-      "lastSuccessAt": "2026-12-24T09:22:48.177Z",
+      "lastCheckedAt": "2026-12-24T12:27:12.987Z",
+      "lastSuccessAt": "2026-12-24T12:27:12.987Z",
       "lastChangedAt": "2026-12-05T06:30:53.970Z",
       "monitorStatus": "ok",
       "price": 26.4,
@@ -245,8 +245,8 @@
         "shippingSourceId": "canyon-shipping-ie-gear",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-24T08:25:48.497Z",
-      "lastSuccessAt": "2026-12-24T08:25:48.497Z",
+      "lastCheckedAt": "2026-12-24T12:27:15.583Z",
+      "lastSuccessAt": "2026-12-24T12:27:15.583Z",
       "lastChangedAt": "2026-12-03T01:38:26.850Z",
       "monitorStatus": "ok",
       "price": 65.99,
@@ -256,7 +256,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "213fc8b841246780cd29647f6a6a39926249579e371a4e93b9d0c8bfcdf36b05",
+      "contentHash": "215662f8b34f832ea0b28d5f069c9263469a521720226baf1c962e524f7310e7",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.canyon.com/en-ie/gear/bike-parts/drivetrain/cassettes/shimano-ultegra-cs-r8000-11-speed-cassette/9100584.html?dwvar_9100584_pv_kassette=11-30+11S",
@@ -423,8 +423,8 @@
         "shippingSourceId": "reichelt-shipping-ie-dhl-10kg",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-24T08:25:49.707Z",
-      "lastSuccessAt": "2026-12-24T08:25:49.707Z",
+      "lastCheckedAt": "2026-12-24T12:27:17.278Z",
+      "lastSuccessAt": "2026-12-24T12:27:17.278Z",
       "lastChangedAt": "2026-12-22T04:24:14.355Z",
       "monitorStatus": "ok",
       "price": 53.85,
@@ -434,7 +434,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "4300d0d17d07f99c97e0b503b14b8653025380918bef8074f10ab45204766a12",
+      "contentHash": "31089b62ff3b8ffbb85b155b7da01e961c7a6e855da49ef90e6984fdf2d866da",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.reichelt.com/ie/en/shop/product/pliers_wrench_250_mm_sw_up_to_46_mm-29233",
@@ -470,8 +470,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-24T08:25:46.920Z",
-      "lastSuccessAt": "2026-12-24T08:25:46.920Z",
+      "lastCheckedAt": "2026-12-24T12:27:13.861Z",
+      "lastSuccessAt": "2026-12-24T12:27:13.861Z",
       "lastChangedAt": "2026-10-07T08:41:16.011Z",
       "monitorStatus": "ok",
       "price": 81.95,
