@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T06:32:22.423Z",
+  "generatedAt": "2026-12-24T07:22:48.402Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -336,8 +336,8 @@
         "currency": "EUR",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-24T00:38:30.747Z",
-      "lastSuccessAt": "2026-12-24T00:38:30.747Z",
+      "lastCheckedAt": "2026-12-24T07:22:48.402Z",
+      "lastSuccessAt": "2026-12-24T07:22:48.402Z",
       "lastChangedAt": "2026-12-24T00:38:30.747Z",
       "monitorStatus": "ok",
       "price": null,
@@ -347,7 +347,7 @@
       "shipsToIreland": null,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "ab40d6fcb1537e7aef2067b7e11ffd1c2818add6aaaa38051d1ab685c1e71d90",
+      "contentHash": "4adff9965c98da63ab3381a58d99c299abce7a1156e97dfc63e878ba63a1afa7",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.reichelt.com/ie/en/shop/service/-12_28",
