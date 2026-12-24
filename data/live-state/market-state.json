@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T23:22:09.927Z",
+  "generatedAt": "2026-12-24T00:38:30.747Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -336,21 +336,23 @@
         "currency": "EUR",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-23T23:22:08.394Z",
-      "lastSuccessAt": "2026-12-23T16:23:17.739Z",
-      "lastChangedAt": "2026-12-22T12:26:49.271Z",
-      "monitorStatus": "http_403",
+      "lastCheckedAt": "2026-12-24T00:38:30.747Z",
+      "lastSuccessAt": "2026-12-24T00:38:30.747Z",
+      "lastChangedAt": "2026-12-24T00:38:30.747Z",
+      "monitorStatus": "ok",
       "price": null,
       "currency": "EUR",
       "availability": "n/a",
       "shippingToIreland": 9.95,
       "shipsToIreland": null,
       "identityStatus": "verified",
-      "httpStatus": 403,
-      "contentHash": "4842ce83563cb8a7ce2b051e81f2d582ce05095d82666125f1bbec539ed24098",
-      "consecutiveFailures": 1,
-      "errorText": "HTTP 403",
-      "responseUrl": "https://www.reichelt.com/ie/en/shop/service/-12_28"
+      "httpStatus": 200,
+      "contentHash": "ab40d6fcb1537e7aef2067b7e11ffd1c2818add6aaaa38051d1ab685c1e71d90",
+      "consecutiveFailures": 0,
+      "errorText": null,
+      "responseUrl": "https://www.reichelt.com/ie/en/shop/service/-12_28",
+      "extracted": null,
+      "rawPrice": null
     },
     "autodoc-ie-knipex-8603250": {
       "sourceId": "autodoc-ie-knipex-8603250",
