@@ -1,7 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T09:22:49.029Z",
+  "generatedAt": "2026-12-24T10:24:01.791Z",
   "runs": [
+    {
+      "status": "completed",
+      "startedAt": "2026-12-24T10:24:01.004Z",
+      "finishedAt": "2026-12-24T10:24:01.791Z",
+      "sourcesDue": 1,
+      "checked": 1,
+      "changed": 0,
+      "failed": 0,
+      "results": [
+        {
+          "sourceId": "canyon-shipping-ie-gear",
+          "status": "ok",
+          "changed": false,
+          "price": null,
+          "shippingToIreland": 9.95,
+          "error": null
+        }
+      ]
+    },
     {
       "status": "completed",
       "startedAt": "2026-12-24T09:22:48.177Z",
@@ -2258,41 +2277,6 @@
           "changed": false,
           "price": null,
           "shippingToIreland": 9.95,
-          "error": null
-        }
-      ]
-    },
-    {
-      "status": "completed",
-      "startedAt": "2026-12-20T06:29:14.785Z",
-      "finishedAt": "2026-12-20T06:29:18.795Z",
-      "sourcesDue": 3,
-      "checked": 3,
-      "changed": 0,
-      "failed": 0,
-      "results": [
-        {
-          "sourceId": "halfords-ie-cnhg701-116",
-          "status": "ok",
-          "changed": false,
-          "price": 26.4,
-          "shippingToIreland": null,
-          "error": null
-        },
-        {
-          "sourceId": "toolfix-ie-knipex-8603250",
-          "status": "ok",
-          "changed": false,
-          "price": 81.95,
-          "shippingToIreland": null,
-          "error": null
-        },
-        {
-          "sourceId": "canyon-ie-csr8000-11-30",
-          "status": "ok",
-          "changed": false,
-          "price": 65.99,
-          "shippingToIreland": null,
           "error": null
         }
       ]
