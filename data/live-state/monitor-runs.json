@@ -1,7 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T16:22:47.257Z",
+  "generatedAt": "2026-12-25T17:22:08.233Z",
   "runs": [
+    {
+      "status": "completed",
+      "startedAt": "2026-12-25T17:22:06.730Z",
+      "finishedAt": "2026-12-25T17:22:08.233Z",
+      "sourcesDue": 1,
+      "checked": 1,
+      "changed": 0,
+      "failed": 0,
+      "results": [
+        {
+          "sourceId": "reichelt-shipping-ie-dhl-10kg",
+          "status": "ok",
+          "changed": false,
+          "price": null,
+          "shippingToIreland": 9.95,
+          "error": null
+        }
+      ]
+    },
     {
       "status": "completed",
       "startedAt": "2026-12-25T16:22:42.093Z",
@@ -2248,25 +2267,6 @@
           "changed": false,
           "price": null,
           "shippingToIreland": 9.95,
-          "error": null
-        }
-      ]
-    },
-    {
-      "status": "completed",
-      "startedAt": "2026-12-21T13:22:28.297Z",
-      "finishedAt": "2026-12-21T13:22:29.859Z",
-      "sourcesDue": 1,
-      "checked": 1,
-      "changed": 0,
-      "failed": 0,
-      "results": [
-        {
-          "sourceId": "reichelt-ie-knipex-8603250",
-          "status": "ok",
-          "changed": false,
-          "price": 53.85,
-          "shippingToIreland": null,
           "error": null
         }
       ]
