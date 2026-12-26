@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T16:22:11.132Z",
+  "generatedAt": "2026-12-26T17:21:58.813Z",
   "runs": [
+    {
+      "status": "completed",
+      "startedAt": "2026-12-26T17:21:56.017Z",
+      "finishedAt": "2026-12-26T17:21:58.813Z",
+      "sourcesDue": 2,
+      "checked": 2,
+      "changed": 0,
+      "failed": 0,
+      "results": [
+        {
+          "sourceId": "halfords-ie-cnhg701-116",
+          "status": "ok",
+          "changed": false,
+          "price": 26.4,
+          "shippingToIreland": null,
+          "error": null
+        },
+        {
+          "sourceId": "reichelt-ie-knipex-8603250",
+          "status": "ok",
+          "changed": false,
+          "price": 53.85,
+          "shippingToIreland": null,
+          "error": null
+        }
+      ]
+    },
     {
       "status": "completed",
       "startedAt": "2026-12-26T16:22:06.538Z",
@@ -2222,25 +2249,6 @@
           "status": "ok",
           "changed": false,
           "price": 65.99,
-          "shippingToIreland": null,
-          "error": null
-        }
-      ]
-    },
-    {
-      "status": "completed",
-      "startedAt": "2026-12-22T13:23:21.375Z",
-      "finishedAt": "2026-12-22T13:23:21.932Z",
-      "sourcesDue": 1,
-      "checked": 1,
-      "changed": 0,
-      "failed": 0,
-      "results": [
-        {
-          "sourceId": "halfords-ie-cnhg701-116",
-          "status": "ok",
-          "changed": false,
-          "price": 26.4,
           "shippingToIreland": null,
           "error": null
         }
