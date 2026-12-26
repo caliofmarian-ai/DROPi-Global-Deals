@@ -1,8 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T11:22:05.771Z",
+  "generatedAt": "2026-12-26T00:38:58.042Z",
   "products": {
     "__shipping__": [
+      {
+        "sourceId": "reichelt-shipping-ie-dhl-10kg",
+        "offerKind": "shipping_tariff",
+        "checkedAt": "2026-12-26T00:38:53.658Z",
+        "eventType": "changed",
+        "monitorStatus": "http_403",
+        "price": null,
+        "currency": "EUR",
+        "availability": "n/a",
+        "shippingToIreland": 9.95,
+        "contentHash": "8471b2837eaa247260215d1b9f2a8d14e7015de05f20381d3d4de1109e71271b"
+      },
       {
         "sourceId": "reichelt-shipping-ie-dhl-10kg",
         "offerKind": "shipping_tariff",
@@ -419,6 +431,18 @@
       }
     ],
     "knipex-8603250": [
+      {
+        "sourceId": "reichelt-ie-knipex-8603250",
+        "offerKind": "source_offer",
+        "checkedAt": "2026-12-26T00:38:58.042Z",
+        "eventType": "changed",
+        "monitorStatus": "http_403",
+        "price": 53.85,
+        "currency": "EUR",
+        "availability": "unknown",
+        "shippingToIreland": null,
+        "contentHash": "18010dbd88e4c674327d3f9b0163f89530c532c8acda9525ed886ee8be28f10a"
+      },
       {
         "sourceId": "reichelt-ie-knipex-8603250",
         "offerKind": "source_offer",
