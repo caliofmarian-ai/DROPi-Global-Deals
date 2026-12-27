@@ -1,7 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T04:23:52.427Z",
+  "generatedAt": "2026-12-27T05:22:47.830Z",
   "runs": [
+    {
+      "status": "completed",
+      "startedAt": "2026-12-27T05:22:46.243Z",
+      "finishedAt": "2026-12-27T05:22:47.830Z",
+      "sourcesDue": 1,
+      "checked": 1,
+      "changed": 0,
+      "failed": 0,
+      "results": [
+        {
+          "sourceId": "reichelt-shipping-ie-dhl-10kg",
+          "status": "ok",
+          "changed": false,
+          "price": null,
+          "shippingToIreland": 9.95,
+          "error": null
+        }
+      ]
+    },
     {
       "status": "completed",
       "startedAt": "2026-12-27T04:23:48.701Z",
@@ -2240,16 +2259,6 @@
           "error": null
         }
       ]
-    },
-    {
-      "status": "completed",
-      "startedAt": "2026-12-23T01:21:55.949Z",
-      "finishedAt": "2026-12-23T01:21:55.949Z",
-      "sourcesDue": 0,
-      "checked": 0,
-      "changed": 0,
-      "failed": 0,
-      "results": []
     }
   ]
 }
