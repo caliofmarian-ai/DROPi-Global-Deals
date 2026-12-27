@@ -1,7 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T22:21:51.270Z",
+  "generatedAt": "2026-12-27T23:21:44.113Z",
   "runs": [
+    {
+      "status": "completed",
+      "startedAt": "2026-12-27T23:21:43.025Z",
+      "finishedAt": "2026-12-27T23:21:44.113Z",
+      "sourcesDue": 1,
+      "checked": 1,
+      "changed": 0,
+      "failed": 0,
+      "results": [
+        {
+          "sourceId": "canyon-shipping-ie-gear",
+          "status": "ok",
+          "changed": false,
+          "price": null,
+          "shippingToIreland": 9.95,
+          "error": null
+        }
+      ]
+    },
     {
       "status": "completed",
       "startedAt": "2026-12-27T22:21:51.270Z",
@@ -2223,16 +2242,6 @@
           "error": null
         }
       ]
-    },
-    {
-      "status": "completed",
-      "startedAt": "2026-12-23T19:22:19.366Z",
-      "finishedAt": "2026-12-23T19:22:19.367Z",
-      "sourcesDue": 0,
-      "checked": 0,
-      "changed": 0,
-      "failed": 0,
-      "results": []
     }
   ]
 }
