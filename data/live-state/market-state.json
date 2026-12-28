@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T07:25:30.262Z",
+  "generatedAt": "2026-12-28T08:27:51.710Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -245,8 +245,8 @@
         "shippingSourceId": "canyon-shipping-ie-gear",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-28T04:27:07.476Z",
-      "lastSuccessAt": "2026-12-28T04:27:07.476Z",
+      "lastCheckedAt": "2026-12-28T08:27:50.605Z",
+      "lastSuccessAt": "2026-12-28T08:27:50.605Z",
       "lastChangedAt": "2026-12-03T01:38:26.850Z",
       "monitorStatus": "ok",
       "price": 65.99,
@@ -423,8 +423,8 @@
         "shippingSourceId": "reichelt-shipping-ie-dhl-10kg",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-28T04:27:08.928Z",
-      "lastSuccessAt": "2026-12-28T04:27:08.928Z",
+      "lastCheckedAt": "2026-12-28T08:27:51.710Z",
+      "lastSuccessAt": "2026-12-28T08:27:51.710Z",
       "lastChangedAt": "2026-12-26T02:24:24.147Z",
       "monitorStatus": "ok",
       "price": 53.85,
@@ -434,7 +434,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "0d75c647b72a5256429be22b872d57586bdb304af46a5ecc00ea255b45c5c327",
+      "contentHash": "f261f61d00d17cbf72f4c12494f0dec22512c2e1b17e00a2fd3d37e1483f8d6b",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.reichelt.com/ie/en/shop/product/pliers_wrench_250_mm_sw_up_to_46_mm-29233",
@@ -470,8 +470,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-28T04:27:05.984Z",
-      "lastSuccessAt": "2026-12-28T04:27:05.984Z",
+      "lastCheckedAt": "2026-12-28T08:27:48.663Z",
+      "lastSuccessAt": "2026-12-28T08:27:48.663Z",
       "lastChangedAt": "2026-10-07T08:41:16.011Z",
       "monitorStatus": "ok",
       "price": 81.95,
@@ -481,7 +481,7 @@
       "shipsToIreland": null,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "2ee200fef15ea9aceb1ce09ad1ad626c6230c25d8247dc93a22817f3a767ec0e",
+      "contentHash": "41c71ffaab2fde467e0238afdccdb2323d1e7c896bdcbb5aa4d0191fefa3ac84",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.toolfix.ie/c/knipex/185/perpage_240",
