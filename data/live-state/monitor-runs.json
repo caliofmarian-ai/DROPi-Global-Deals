@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T00:47:28.722Z",
+  "generatedAt": "2026-12-29T01:33:09.910Z",
   "runs": [
+    {
+      "status": "completed",
+      "startedAt": "2026-12-29T01:33:07.568Z",
+      "finishedAt": "2026-12-29T01:33:09.910Z",
+      "sourcesDue": 2,
+      "checked": 2,
+      "changed": 0,
+      "failed": 0,
+      "results": [
+        {
+          "sourceId": "canyon-shipping-ie-gear",
+          "status": "ok",
+          "changed": false,
+          "price": null,
+          "shippingToIreland": 9.95,
+          "error": null
+        },
+        {
+          "sourceId": "halfords-ie-cnhg701-116",
+          "status": "ok",
+          "changed": false,
+          "price": 26.4,
+          "shippingToIreland": null,
+          "error": null
+        }
+      ]
+    },
     {
       "status": "completed",
       "startedAt": "2026-12-29T00:47:27.159Z",
@@ -2206,25 +2233,6 @@
       "changed": 0,
       "failed": 0,
       "results": []
-    },
-    {
-      "status": "completed",
-      "startedAt": "2026-12-24T21:22:08.434Z",
-      "finishedAt": "2026-12-24T21:22:09.134Z",
-      "sourcesDue": 1,
-      "checked": 1,
-      "changed": 0,
-      "failed": 0,
-      "results": [
-        {
-          "sourceId": "halfords-ie-cnhg701-116",
-          "status": "ok",
-          "changed": false,
-          "price": 26.4,
-          "shippingToIreland": null,
-          "error": null
-        }
-      ]
     }
   ]
 }
