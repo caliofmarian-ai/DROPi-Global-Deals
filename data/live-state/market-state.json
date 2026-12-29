@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T16:23:56.985Z",
+  "generatedAt": "2026-12-29T18:26:29.820Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -102,8 +102,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-29T15:22:59.418Z",
-      "lastSuccessAt": "2026-12-29T15:22:59.418Z",
+      "lastCheckedAt": "2026-12-29T18:26:25.832Z",
+      "lastSuccessAt": "2026-12-29T18:26:25.832Z",
       "lastChangedAt": "2026-12-05T06:30:53.970Z",
       "monitorStatus": "ok",
       "price": 26.4,
@@ -245,8 +245,8 @@
         "shippingSourceId": "canyon-shipping-ie-gear",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-29T14:22:38.100Z",
-      "lastSuccessAt": "2026-12-29T14:22:38.100Z",
+      "lastCheckedAt": "2026-12-29T18:26:28.703Z",
+      "lastSuccessAt": "2026-12-29T18:26:28.703Z",
       "lastChangedAt": "2026-12-03T01:38:26.850Z",
       "monitorStatus": "ok",
       "price": 65.99,
@@ -256,7 +256,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "a5379c73021ac0149c5d08d769e2bf4d3be9c7ea5a9bc5cfe29058256f456e48",
+      "contentHash": "53df2b3bbadca683b86a628768633c5f8697f43858737fb7677194d320310c53",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.canyon.com/en-ie/gear/bike-parts/drivetrain/cassettes/shimano-ultegra-cs-r8000-11-speed-cassette/9100584.html?dwvar_9100584_pv_kassette=11-30+11S",
@@ -336,8 +336,8 @@
         "currency": "EUR",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-29T11:23:21.257Z",
-      "lastSuccessAt": "2026-12-29T11:23:21.257Z",
+      "lastCheckedAt": "2026-12-29T18:26:21.799Z",
+      "lastSuccessAt": "2026-12-29T18:26:21.799Z",
       "lastChangedAt": "2026-12-29T11:23:21.257Z",
       "monitorStatus": "ok",
       "price": null,
@@ -347,7 +347,7 @@
       "shipsToIreland": null,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "c611db51bfcf4cedd49aea97cbef366e94564145fc41ee3ca63df0ae26c6eb70",
+      "contentHash": "2c20579e1c278b28871db681874b3ad547836083fa2dd7bfb2daab872a8448a1",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.reichelt.com/ie/en/shop/service/-12_28",
@@ -423,21 +423,27 @@
         "shippingSourceId": "reichelt-shipping-ie-dhl-10kg",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-29T16:23:56.985Z",
-      "lastSuccessAt": "2026-12-29T12:27:00.628Z",
-      "lastChangedAt": "2026-12-26T02:24:24.147Z",
-      "monitorStatus": "http_403",
+      "lastCheckedAt": "2026-12-29T18:26:29.820Z",
+      "lastSuccessAt": "2026-12-29T18:26:29.820Z",
+      "lastChangedAt": "2026-12-29T18:26:29.820Z",
+      "monitorStatus": "ok",
       "price": 53.85,
       "currency": "EUR",
       "availability": "unknown",
       "shippingToIreland": null,
       "shipsToIreland": true,
       "identityStatus": "verified",
-      "httpStatus": 403,
-      "contentHash": "876b5b3e9b386f8d48efa668b5c805aef3aa430bf6ee9457f3d1c65e283a6108",
-      "consecutiveFailures": 1,
-      "errorText": "HTTP 403",
-      "responseUrl": "https://www.reichelt.com/ie/en/shop/product/pliers_wrench_250_mm_sw_up_to_46_mm-29233"
+      "httpStatus": 200,
+      "contentHash": "b342624f7ca8fc07acdf2a461b8a5ab7e4c1f790c27be5742f65d76a1f75401b",
+      "consecutiveFailures": 0,
+      "errorText": null,
+      "responseUrl": "https://www.reichelt.com/ie/en/shop/product/pliers_wrench_250_mm_sw_up_to_46_mm-29233",
+      "extracted": {
+        "sku": null,
+        "mpn": null,
+        "gtin": null
+      },
+      "rawPrice": 53.85
     },
     "toolfix-ie-knipex-8603250": {
       "sourceId": "toolfix-ie-knipex-8603250",
@@ -464,8 +470,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-29T14:22:36.054Z",
-      "lastSuccessAt": "2026-12-29T14:22:36.054Z",
+      "lastCheckedAt": "2026-12-29T18:26:26.713Z",
+      "lastSuccessAt": "2026-12-29T18:26:26.713Z",
       "lastChangedAt": "2026-10-07T08:41:16.011Z",
       "monitorStatus": "ok",
       "price": 81.95,
