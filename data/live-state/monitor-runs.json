@@ -1,7 +1,50 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T09:23:51.087Z",
+  "generatedAt": "2026-12-29T10:22:58.552Z",
   "runs": [
+    {
+      "status": "completed",
+      "startedAt": "2026-12-29T10:22:52.865Z",
+      "finishedAt": "2026-12-29T10:22:58.552Z",
+      "sourcesDue": 4,
+      "checked": 4,
+      "changed": 1,
+      "failed": 1,
+      "results": [
+        {
+          "sourceId": "reichelt-shipping-ie-dhl-10kg",
+          "status": "http_403",
+          "changed": true,
+          "price": null,
+          "shippingToIreland": null,
+          "error": "HTTP 403"
+        },
+        {
+          "sourceId": "halfords-ie-cnhg701-116",
+          "status": "ok",
+          "changed": false,
+          "price": 26.4,
+          "shippingToIreland": null,
+          "error": null
+        },
+        {
+          "sourceId": "toolfix-ie-knipex-8603250",
+          "status": "ok",
+          "changed": false,
+          "price": 81.95,
+          "shippingToIreland": null,
+          "error": null
+        },
+        {
+          "sourceId": "canyon-ie-csr8000-11-30",
+          "status": "ok",
+          "changed": false,
+          "price": 65.99,
+          "shippingToIreland": null,
+          "error": null
+        }
+      ]
+    },
     {
       "status": "completed",
       "startedAt": "2026-12-29T09:23:51.087Z",
@@ -2208,16 +2251,6 @@
           "error": null
         }
       ]
-    },
-    {
-      "status": "completed",
-      "startedAt": "2026-12-25T06:31:38.974Z",
-      "finishedAt": "2026-12-25T06:31:38.974Z",
-      "sourcesDue": 0,
-      "checked": 0,
-      "changed": 0,
-      "failed": 0,
-      "results": []
     }
   ]
 }
