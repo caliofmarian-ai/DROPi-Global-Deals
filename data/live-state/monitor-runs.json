@@ -1,7 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T15:23:00.008Z",
+  "generatedAt": "2026-12-29T16:23:58.566Z",
   "runs": [
+    {
+      "status": "degraded",
+      "startedAt": "2026-12-29T16:23:56.985Z",
+      "finishedAt": "2026-12-29T16:23:58.566Z",
+      "sourcesDue": 1,
+      "checked": 1,
+      "changed": 1,
+      "failed": 1,
+      "results": [
+        {
+          "sourceId": "reichelt-ie-knipex-8603250",
+          "status": "http_403",
+          "changed": true,
+          "price": null,
+          "shippingToIreland": null,
+          "error": "HTTP 403"
+        }
+      ]
+    },
     {
       "status": "completed",
       "startedAt": "2026-12-29T15:22:58.356Z",
@@ -2200,57 +2219,6 @@
       "changed": 0,
       "failed": 0,
       "results": []
-    },
-    {
-      "status": "completed",
-      "startedAt": "2026-12-25T12:26:45.535Z",
-      "finishedAt": "2026-12-25T12:26:51.124Z",
-      "sourcesDue": 5,
-      "checked": 5,
-      "changed": 0,
-      "failed": 0,
-      "results": [
-        {
-          "sourceId": "canyon-shipping-ie-gear",
-          "status": "ok",
-          "changed": false,
-          "price": null,
-          "shippingToIreland": 9.95,
-          "error": null
-        },
-        {
-          "sourceId": "halfords-ie-cnhg701-116",
-          "status": "ok",
-          "changed": false,
-          "price": 26.4,
-          "shippingToIreland": null,
-          "error": null
-        },
-        {
-          "sourceId": "toolfix-ie-knipex-8603250",
-          "status": "ok",
-          "changed": false,
-          "price": 81.95,
-          "shippingToIreland": null,
-          "error": null
-        },
-        {
-          "sourceId": "canyon-ie-csr8000-11-30",
-          "status": "ok",
-          "changed": false,
-          "price": 65.99,
-          "shippingToIreland": null,
-          "error": null
-        },
-        {
-          "sourceId": "reichelt-ie-knipex-8603250",
-          "status": "ok",
-          "changed": false,
-          "price": 53.85,
-          "shippingToIreland": null,
-          "error": null
-        }
-      ]
     }
   ]
 }
