@@ -1,7 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T18:24:58.762Z",
+  "generatedAt": "2026-12-30T19:22:09.197Z",
   "runs": [
+    {
+      "status": "completed",
+      "startedAt": "2026-12-30T19:22:07.597Z",
+      "finishedAt": "2026-12-30T19:22:09.197Z",
+      "sourcesDue": 1,
+      "checked": 1,
+      "changed": 0,
+      "failed": 0,
+      "results": [
+        {
+          "sourceId": "toolfix-ie-knipex-8603250",
+          "status": "ok",
+          "changed": false,
+          "price": 81.95,
+          "shippingToIreland": null,
+          "error": null
+        }
+      ]
+    },
     {
       "status": "completed",
       "startedAt": "2026-12-30T18:24:55.539Z",
@@ -2236,33 +2255,6 @@
           "status": "ok",
           "changed": false,
           "price": 65.99,
-          "shippingToIreland": null,
-          "error": null
-        }
-      ]
-    },
-    {
-      "status": "completed",
-      "startedAt": "2026-12-26T15:21:51.374Z",
-      "finishedAt": "2026-12-26T15:21:52.770Z",
-      "sourcesDue": 2,
-      "checked": 2,
-      "changed": 0,
-      "failed": 0,
-      "results": [
-        {
-          "sourceId": "canyon-shipping-ie-gear",
-          "status": "ok",
-          "changed": false,
-          "price": null,
-          "shippingToIreland": 9.95,
-          "error": null
-        },
-        {
-          "sourceId": "halfords-ie-cnhg701-116",
-          "status": "ok",
-          "changed": false,
-          "price": 26.4,
           "shippingToIreland": null,
           "error": null
         }
