@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T16:22:09.397Z",
+  "generatedAt": "2026-12-30T18:24:56.964Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -60,8 +60,8 @@
         "currency": "EUR",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-30T11:22:42.521Z",
-      "lastSuccessAt": "2026-12-30T11:22:42.521Z",
+      "lastCheckedAt": "2026-12-30T18:24:55.540Z",
+      "lastSuccessAt": "2026-12-30T18:24:55.540Z",
       "lastChangedAt": "2026-09-16T18:33:45.805Z",
       "monitorStatus": "ok",
       "price": null,
@@ -71,7 +71,7 @@
       "shipsToIreland": null,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "c183a9c305baccc899698a8b7a331b6556cbc922c81a05e489821c4cc0b8bbd2",
+      "contentHash": "a07a88011b824f8dba56d4202418ef07c205704f1614595ca8ed6893e388cb37",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.canyon.com/en-ie/customer-service/shipping-delivery/shipping.html",
@@ -102,8 +102,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-30T15:23:36.972Z",
-      "lastSuccessAt": "2026-12-30T15:23:36.972Z",
+      "lastCheckedAt": "2026-12-30T18:24:56.379Z",
+      "lastSuccessAt": "2026-12-30T18:24:56.379Z",
       "lastChangedAt": "2026-12-05T06:30:53.970Z",
       "monitorStatus": "ok",
       "price": 26.4,
@@ -423,8 +423,8 @@
         "shippingSourceId": "reichelt-shipping-ie-dhl-10kg",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-30T14:24:23.470Z",
-      "lastSuccessAt": "2026-12-30T14:24:23.470Z",
+      "lastCheckedAt": "2026-12-30T18:24:56.964Z",
+      "lastSuccessAt": "2026-12-30T18:24:56.964Z",
       "lastChangedAt": "2026-12-30T14:24:23.470Z",
       "monitorStatus": "ok",
       "price": 53.85,
@@ -434,7 +434,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "509e9fea9cb44703ffed047d508d41df1f126b55b1a597033afba3d98dac898f",
+      "contentHash": "37a2963cff2863a18096b8985ae21bea419c2afe947674994ab785d0642efa6a",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.reichelt.com/ie/en/shop/product/pliers_wrench_250_mm_sw_up_to_46_mm-29233",
