@@ -1,7 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T01:22:33.508Z",
+  "generatedAt": "2026-12-31T02:25:45.092Z",
   "runs": [
+    {
+      "status": "completed",
+      "startedAt": "2026-12-31T02:25:44.224Z",
+      "finishedAt": "2026-12-31T02:25:45.092Z",
+      "sourcesDue": 1,
+      "checked": 1,
+      "changed": 0,
+      "failed": 0,
+      "results": [
+        {
+          "sourceId": "canyon-ie-csr8000-11-30",
+          "status": "ok",
+          "changed": false,
+          "price": 65.99,
+          "shippingToIreland": null,
+          "error": null
+        }
+      ]
+    },
     {
       "status": "completed",
       "startedAt": "2026-12-31T01:22:30.471Z",
@@ -2251,16 +2270,6 @@
           "error": null
         }
       ]
-    },
-    {
-      "status": "completed",
-      "startedAt": "2026-12-26T22:21:44.800Z",
-      "finishedAt": "2026-12-26T22:21:44.801Z",
-      "sourcesDue": 0,
-      "checked": 0,
-      "changed": 0,
-      "failed": 0,
-      "results": []
     }
   ]
 }

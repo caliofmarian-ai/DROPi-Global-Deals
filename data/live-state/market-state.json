@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T01:22:31.993Z",
+  "generatedAt": "2026-12-31T02:25:44.224Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -245,8 +245,8 @@
         "shippingSourceId": "canyon-shipping-ie-gear",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-30T23:22:50.386Z",
-      "lastSuccessAt": "2026-12-30T23:22:50.386Z",
+      "lastCheckedAt": "2026-12-31T02:25:44.224Z",
+      "lastSuccessAt": "2026-12-31T02:25:44.224Z",
       "lastChangedAt": "2026-12-03T01:38:26.850Z",
       "monitorStatus": "ok",
       "price": 65.99,
