@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T09:23:38.360Z",
+  "generatedAt": "2026-12-31T10:23:09.258Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -245,8 +245,8 @@
         "shippingSourceId": "canyon-shipping-ie-gear",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-31T06:33:15.384Z",
-      "lastSuccessAt": "2026-12-31T06:33:15.384Z",
+      "lastCheckedAt": "2026-12-31T10:23:09.258Z",
+      "lastSuccessAt": "2026-12-31T10:23:09.258Z",
       "lastChangedAt": "2026-12-03T01:38:26.850Z",
       "monitorStatus": "ok",
       "price": 65.99,
@@ -256,7 +256,7 @@
       "shipsToIreland": true,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "16889ac7454b43d1e0918518aa79d0726222789cc1ae90be7a9d0309689b064c",
+      "contentHash": "69cc918a4079a9c34bd5b745cfdfe13278c509e8c7fa44c09205da09ea8f4733",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.canyon.com/en-ie/gear/bike-parts/drivetrain/cassettes/shimano-ultegra-cs-r8000-11-speed-cassette/9100584.html?dwvar_9100584_pv_kassette=11-30+11S",
@@ -336,23 +336,21 @@
         "currency": "EUR",
         "enabled": true
       },
-      "lastCheckedAt": "2026-12-31T03:25:40.357Z",
+      "lastCheckedAt": "2026-12-31T10:23:07.650Z",
       "lastSuccessAt": "2026-12-31T03:25:40.357Z",
       "lastChangedAt": "2026-12-29T11:23:21.257Z",
-      "monitorStatus": "ok",
+      "monitorStatus": "http_403",
       "price": null,
       "currency": "EUR",
       "availability": "n/a",
       "shippingToIreland": 9.95,
       "shipsToIreland": null,
       "identityStatus": "verified",
-      "httpStatus": 200,
+      "httpStatus": 403,
       "contentHash": "a43b238b39105837ddc27bffcf28de616b4d8e9796d38074f648d56c5b23ce77",
-      "consecutiveFailures": 0,
-      "errorText": null,
-      "responseUrl": "https://www.reichelt.com/ie/en/shop/service/-12_28",
-      "extracted": null,
-      "rawPrice": null
+      "consecutiveFailures": 1,
+      "errorText": "HTTP 403",
+      "responseUrl": "https://www.reichelt.com/ie/en/shop/service/-12_28"
     },
     "autodoc-ie-knipex-8603250": {
       "sourceId": "autodoc-ie-knipex-8603250",
