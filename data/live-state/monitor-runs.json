@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T04:25:07.143Z",
+  "generatedAt": "2027-01-01T05:25:13.423Z",
   "runs": [
+    {
+      "status": "completed",
+      "startedAt": "2027-01-01T05:25:13.423Z",
+      "finishedAt": "2027-01-01T05:25:13.423Z",
+      "sourcesDue": 0,
+      "checked": 0,
+      "changed": 0,
+      "failed": 0,
+      "results": []
+    },
     {
       "status": "completed",
       "startedAt": "2027-01-01T04:25:03.104Z",
@@ -2260,25 +2270,6 @@
       "changed": 0,
       "failed": 0,
       "results": []
-    },
-    {
-      "status": "completed",
-      "startedAt": "2026-12-28T01:22:34.551Z",
-      "finishedAt": "2026-12-28T01:22:35.950Z",
-      "sourcesDue": 1,
-      "checked": 1,
-      "changed": 0,
-      "failed": 0,
-      "results": [
-        {
-          "sourceId": "reichelt-shipping-ie-dhl-10kg",
-          "status": "ok",
-          "changed": false,
-          "price": null,
-          "shippingToIreland": 9.95,
-          "error": null
-        }
-      ]
     }
   ]
 }
