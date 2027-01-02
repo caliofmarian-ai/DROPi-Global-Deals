@@ -1,7 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T09:22:13.950Z",
+  "generatedAt": "2027-01-02T10:22:15.385Z",
   "runs": [
+    {
+      "status": "completed",
+      "startedAt": "2027-01-02T10:22:13.868Z",
+      "finishedAt": "2027-01-02T10:22:15.385Z",
+      "sourcesDue": 1,
+      "checked": 1,
+      "changed": 0,
+      "failed": 0,
+      "results": [
+        {
+          "sourceId": "reichelt-ie-knipex-8603250",
+          "status": "ok",
+          "changed": false,
+          "price": 53.85,
+          "shippingToIreland": null,
+          "error": null
+        }
+      ]
+    },
     {
       "status": "completed",
       "startedAt": "2027-01-02T09:22:13.353Z",
@@ -2235,33 +2254,6 @@
           "status": "ok",
           "changed": false,
           "price": 26.4,
-          "shippingToIreland": null,
-          "error": null
-        }
-      ]
-    },
-    {
-      "status": "completed",
-      "startedAt": "2026-12-29T06:31:44.388Z",
-      "finishedAt": "2026-12-29T06:31:46.657Z",
-      "sourcesDue": 2,
-      "checked": 2,
-      "changed": 0,
-      "failed": 0,
-      "results": [
-        {
-          "sourceId": "toolfix-ie-knipex-8603250",
-          "status": "ok",
-          "changed": false,
-          "price": 81.95,
-          "shippingToIreland": null,
-          "error": null
-        },
-        {
-          "sourceId": "canyon-ie-csr8000-11-30",
-          "status": "ok",
-          "changed": false,
-          "price": 65.99,
           "shippingToIreland": null,
           "error": null
         }
