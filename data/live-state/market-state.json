@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T05:22:47.627Z",
+  "generatedAt": "2027-01-02T06:28:51.299Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -102,8 +102,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2027-01-02T03:23:59.438Z",
-      "lastSuccessAt": "2027-01-02T03:23:59.438Z",
+      "lastCheckedAt": "2027-01-02T06:28:50.116Z",
+      "lastSuccessAt": "2027-01-02T06:28:50.116Z",
       "lastChangedAt": "2026-12-05T06:30:53.970Z",
       "monitorStatus": "ok",
       "price": 26.4,
@@ -113,7 +113,7 @@
       "shipsToIreland": null,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "af730d607a82962261ab0e753d3dae2ab81d95b9fbeaa5030b7cffd316aaf13b",
+      "contentHash": "18dcc181cc310c749d11787b9579be9c65b146bb7e5894a641baf001355eb939",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.halfords.ie/cycling/gears-drivetrain-cables/shimano-xt%2Fultegra-cn-hg701-11-speed-chain%2C-116-links-730667.html",
@@ -423,21 +423,27 @@
         "shippingSourceId": "reichelt-shipping-ie-dhl-10kg",
         "enabled": true
       },
-      "lastCheckedAt": "2027-01-02T04:23:41.105Z",
-      "lastSuccessAt": "2027-01-02T00:37:26.651Z",
-      "lastChangedAt": "2026-12-30T14:24:23.470Z",
-      "monitorStatus": "http_403",
+      "lastCheckedAt": "2027-01-02T06:28:51.299Z",
+      "lastSuccessAt": "2027-01-02T06:28:51.299Z",
+      "lastChangedAt": "2027-01-02T06:28:51.299Z",
+      "monitorStatus": "ok",
       "price": 53.85,
       "currency": "EUR",
       "availability": "unknown",
       "shippingToIreland": null,
       "shipsToIreland": true,
       "identityStatus": "verified",
-      "httpStatus": 403,
-      "contentHash": "ec51b3e4ee8e424e75ed70c0eb95b9e407f0fffb73d5c95d2129a2a82f79952c",
-      "consecutiveFailures": 1,
-      "errorText": "HTTP 403",
-      "responseUrl": "https://www.reichelt.com/ie/en/shop/product/pliers_wrench_250_mm_sw_up_to_46_mm-29233"
+      "httpStatus": 200,
+      "contentHash": "563c585bf96d140a4877c0127d325508b818d4c46697aed600d08e4a4e88fc00",
+      "consecutiveFailures": 0,
+      "errorText": null,
+      "responseUrl": "https://www.reichelt.com/ie/en/shop/product/pliers_wrench_250_mm_sw_up_to_46_mm-29233",
+      "extracted": {
+        "sku": null,
+        "mpn": null,
+        "gtin": null
+      },
+      "rawPrice": 53.85
     },
     "toolfix-ie-knipex-8603250": {
       "sourceId": "toolfix-ie-knipex-8603250",
