@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T06:28:51.299Z",
+  "generatedAt": "2027-01-02T08:23:05.294Z",
   "sources": {
     "bike24-shipping-ie": {
       "sourceId": "bike24-shipping-ie",
@@ -245,8 +245,8 @@
         "shippingSourceId": "canyon-shipping-ie-gear",
         "enabled": true
       },
-      "lastCheckedAt": "2027-01-02T04:23:39.512Z",
-      "lastSuccessAt": "2027-01-02T04:23:39.512Z",
+      "lastCheckedAt": "2027-01-02T08:23:05.294Z",
+      "lastSuccessAt": "2027-01-02T08:23:05.294Z",
       "lastChangedAt": "2026-12-03T01:38:26.850Z",
       "monitorStatus": "ok",
       "price": 65.99,
@@ -470,8 +470,8 @@
         "comparisonEligible": true,
         "enabled": true
       },
-      "lastCheckedAt": "2027-01-02T04:23:37.686Z",
-      "lastSuccessAt": "2027-01-02T04:23:37.686Z",
+      "lastCheckedAt": "2027-01-02T08:23:03.571Z",
+      "lastSuccessAt": "2027-01-02T08:23:03.571Z",
       "lastChangedAt": "2026-10-07T08:41:16.011Z",
       "monitorStatus": "ok",
       "price": 81.95,
@@ -481,7 +481,7 @@
       "shipsToIreland": null,
       "identityStatus": "verified",
       "httpStatus": 200,
-      "contentHash": "e2ee82bcbe1bebd0094c16135e501615a884eec259867813ab7ae41e6a2f9e9e",
+      "contentHash": "90d408a6dedcd903c6c46d7697724b95c9819509c5246dbf8abc3cd6629ad4a7",
       "consecutiveFailures": 0,
       "errorText": null,
       "responseUrl": "https://www.toolfix.ie/c/knipex/185/perpage_240",
